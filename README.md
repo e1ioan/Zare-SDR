@@ -8,7 +8,7 @@ The Google Play edition supports DMR, YSF and D-STAR data and call information, 
 
 ### Option 1 — Keep Zare from Google Play and install the Voice plugin
 
-1. Open the **[Zare downloads (GitHub Releases)](https://github.com/e1ioan/Zare-SDR-private/releases)** page on your phone.
+1. Open the **[Zare downloads (GitHub Releases)]([https://github.com/e1ioan/Zare-SDR/releases](https://github.com/e1ioan/Zare-SDR/tree/main/releases))** page on your phone.
 2. Under **Assets** in the latest compatible official release, download the APK named `Zare-Voice-...apk`.
 3. Open the downloaded APK and install it. If Android asks for permission to install apps from your browser or file manager, allow it for this installation.
 4. Return to Zare from Google Play. It detects the installed plugin automatically. Reopen Zare if needed.
