@@ -1,0 +1,35 @@
+{
+  "dump1090Commit": "efe64db3c6ba1520291331628a33c1e208e851a6",
+  "errorCorrection": false,
+  "numpy": "2.3.5",
+  "results": [
+    {
+      "file": "clean-2000000",
+      "frames": 5,
+      "expected": 5,
+      "comparison": "exact",
+      "oracleInputSha256": "8c3564a858c14d3f877d7633bed2cd15c88f55488fd72aecdffc82a36af3197f"
+    },
+    {
+      "file": "clean-2048000",
+      "frames": 5,
+      "expected": 5,
+      "comparison": "exact",
+      "oracleInputSha256": "f9eea998852389ee943dd170af92a406a822353d99006269f2a9d3be3b5fd34a"
+    },
+    {
+      "file": "impaired-2048000",
+      "frames": 5,
+      "expected": 5,
+      "comparison": "exact",
+      "oracleInputSha256": "0b325e319de55b9557fbc472df20556d1fbade0d2123ac837da6c7cf6a9c0e07"
+    },
+    {
+      "file": "stress-2048000",
+      "frames": 2,
+      "expected": 5,
+      "comparison": "sensitivity-limit-subset",
+      "oracleInputSha256": "42b7bc566b44750e43dad419e4ad8195f94b1bee4980e3e476b712dd7cd90065"
+    }
+  ]
+}

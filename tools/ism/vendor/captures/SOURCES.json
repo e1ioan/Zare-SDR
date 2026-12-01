@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/merbanan/rtl_433_tests",
+  "commit": "1aa8c29d6b9383739d1aeed495dbc5069b704392",
+  "files": {
+    "nexus": "tests/nexus/01/gfile001",
+    "rubicson": "tests/rubicson/02/ch1-26.8-433.92M_250k",
+    "bresser": "tests/bresser_3ch/gfile001",
+    "wh2": "tests/fineoffset/fineoffset_wh2/01/gfile001",
+    "wh2a": "tests/fineoffset/fineoffset_wh2A/01/g001_433.92M_250k",
+    "wh5": "tests/fineoffset/fineoffset_wh2/02/g007_433.92M_250k"
+  },
+  "originalSampleRate": 250000,
+  "format": "CU8",
+  "receiverCenterHz": 433920000
+}

@@ -1,0 +1,15 @@
+{
+  "id": "foxhunt",
+  "name": "Fox hunt",
+  "description": "Direction finding workspace: Radio menu entry, sweep ring, marks, map, tone and optional precise location.",
+  "paths": [
+    "app/src/main/java/dev/carpathian/sdr/FoxHunt*.kt",
+    "app/src/test/java/dev/carpathian/sdr/FoxHunt*.kt",
+    "core/src/main/kotlin/dev/carpathian/sdr/core/foxhunt",
+    "core/src/test/kotlin/dev/carpathian/sdr/core/foxhunt",
+    "docs/FOX_HUNT.md"
+  ],
+  "drop_empty_sections": ["CHANGELOG.md"],
+  "regenerate": [["tools/publication/render_privacy.py"]],
+  "traces": ["fox[ _-]?hunt"]
+}

@@ -1,0 +1,243 @@
+{
+  "fixtureRepo": "https://github.com/merbanan/rtl_433_tests",
+  "commit": "1bd5af52f389f0150bda566437e7d5e17e11fc7f",
+  "oracleCommit": "f35183aaf1d2d905d422fd70bcae4eb7349d6186",
+  "centerNote": "Use filename center when present; generic gfiles use nominal test centers. Froggit reference documentation gives 868.140 MHz as operating tune; filename does not prove precise original hardware center.",
+  "cases": [
+    {
+      "name": "prologue",
+      "path": "tests/prologue/02/prologue_199_56_ch1.cu8",
+      "sha256": "392e91d111cbce2885def951d97cc5a76c973403a8ff4301c6789cdf4b47c0ba",
+      "oracleProtocol": 3,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "twin",
+      "path": "tests/TFA-Twin-Plus-30.3049/01/gfile001.cu8",
+      "sha256": "bbf5bf6fbd4cbd25849db58e17473a159be92d0db9d7eeb7dfffe15eb022ee46",
+      "oracleProtocol": 31,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "auriol-hg",
+      "path": "tests/auriol/Auriol_HG02832D/g001_433.93M_250k.cu8",
+      "sha256": "782a3aeb19ac981a10cdd9b0e53031d56deb27a720659f9f65a979fee51279c4",
+      "oracleProtocol": 141,
+      "rate": 250000,
+      "centerHz": 433930000
+    },
+    {
+      "name": "auriol-afw",
+      "path": "tests/auriol/Auriol_AFW2A1/g017_433.91M_250k.cu8",
+      "sha256": "434ec665aca5e4a2b924479ad876dd3efa6f58c996aea77546c0f15a469ed38f",
+      "oracleProtocol": 146,
+      "rate": 250000,
+      "centerHz": 433910000
+    },
+    {
+      "name": "auriol-aft",
+      "path": "tests/auriol/Auriol_AFT77B2/g001_433.92M_250k.cu8",
+      "sha256": "fa3f18d8ac6875b453bf0827802a52b9dfe1f49baf488cde2b39764cb79031bf",
+      "oracleProtocol": 184,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "gt02",
+      "path": "tests/Globaltronics/GT-WT-02/01/gfile003.cu8",
+      "sha256": "8a9ee46cf4de09d109d28a2259e0923b11e47c856a5416877bd4e776d43ea7d8",
+      "oracleProtocol": 25,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "gt02new",
+      "path": "tests/Globaltronics/GT-WT-02/02/g170_433.92M_250k.cu8",
+      "sha256": "8ea2cc931e9e52bcf48b43907e87dec51b82b7fca6fade1f8050d94ba038dc72",
+      "oracleProtocol": 25,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "gt03",
+      "path": "tests/Globaltronics/GT-WT-03/01/g001_433.92M_250k.cu8",
+      "sha256": "0e3048d18f63bd0b8dcc52ba035abbb23d4644cead7680cccd94ee0e05c107cc",
+      "oracleProtocol": 138,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "tx141b2",
+      "path": "tests/lacrosse/tx141-bv2/g001_433.92M_250k.cu8",
+      "sha256": "c310113161abb68f6f8525401338aba1051721793da991bd9db19b2be71f3209",
+      "oracleProtocol": 73,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "tx141b3",
+      "path": "tests/lacrosse/tx141-bv3/g001_433.92M_250k.cu8",
+      "sha256": "5788aea7064a237cfe7214f1c5d5688eafb7db9328f77bef517a7e03c20a65a1",
+      "oracleProtocol": 73,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "tx141w",
+      "path": "tests/lacrosse/tx141w/g001_433.92M_250k.cu8",
+      "sha256": "bf3cd6b5065e54587ba586a97942cc1af98e84ef47bc1579c63ddcc9fa460551",
+      "oracleProtocol": 73,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "acurite606",
+      "path": "tests/acurite/Acurite_606TX/05/gfile001.cu8",
+      "sha256": "0562297543d27a06a23c40964a327c347b3e5d3af8e71cf07bfaafc1eb2f509a",
+      "oracleProtocol": 55,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "acurite592",
+      "path": "tests/acurite/Acurite_592TXR/acurite-592txr-003.cu8",
+      "sha256": "07e7686a2aa60545d12870d0f15d1d115f3d89698bb64ab39399ceff7896482c",
+      "oracleProtocol": 40,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "acurite986",
+      "path": "tests/acurite/Acurite_986/Acurite_TX_51.cu8",
+      "sha256": "2b4fb79e657b6516cb56aee0321a3d77d8db212ff79eaced175ac2e7d2c04c97",
+      "oracleProtocol": 41,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "oregon-thgr",
+      "path": "tests/oregon_scientific/thgr122n/01/THGR122N_188_54_ch1.cu8",
+      "sha256": "3152f7f665266552947c3444029d0dfaf7a9de8f6c95eac83f0abc163eafe7ce",
+      "oracleProtocol": 12,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "oregon-thn",
+      "path": "tests/oregon_scientific/THN132N/THN132N_180_ch3.cu8",
+      "sha256": "f4144370a7a6ee33d8b50e7d53569cf44317d6959dbd43e5b029be217c5c7e07",
+      "oracleProtocol": 12,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "oregon-wgr",
+      "path": "tests/oregon_scientific/WGR800X/01/WGR800X-g001_433.92M_250k.cu8",
+      "sha256": "4f3f50866a586c913dabcc3118af25b4c82a80fd0e5af80981e6be730bb39c31",
+      "oracleProtocol": 12,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "wh1080",
+      "path": "tests/fineoffset/fineoffset_wh1080/01/gfile001.cu8",
+      "sha256": "60801db8c6cdb5f4bf28a1f96001e664ea97357f73e436b9f2a06b6ed47d69e1",
+      "oracleProtocol": 32,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "gt02-old2",
+      "path": "tests/Globaltronics/GT-WT-02/04/g005_433.92M_250k.cu8",
+      "sha256": "c3773634b08374e71bcb2941f92b052a14490de024c667c92eb5cd00975d008e",
+      "oracleProtocol": 25,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "gt02-old3",
+      "path": "tests/Globaltronics/GT-WT-02/02/g269_433.92M_250k.cu8",
+      "sha256": "3d8ab986f019bbfd67e7c682306d938fd63bc274b326145fdfb0b49c44b599f4",
+      "oracleProtocol": 25,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "gt02-old4",
+      "path": "tests/Globaltronics/GT-WT-02/02/g299_433.92M_250k.cu8",
+      "sha256": "761d638b1f8a9fcd289595b8c8d7c29993ca60e7ac30a8ffcf3998040317b145",
+      "oracleProtocol": 25,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "froggit868",
+      "path": "tests/froggit_wh1080_Pass14c/01/gfile001.cu8",
+      "sha256": "a5e5ac908ebfe7c014f2e6ab563ab966f73b3246824349dc01f300feb1d2a2ee",
+      "oracleProtocol": 32,
+      "rate": 250000,
+      "centerHz": 868140000
+    },
+    {
+      "name": "wh1050-868",
+      "path": "tests/fineoffset/fineoffset_wh1050/02_TFA_STRATOS_35_1077/g001_868.4M_250k.cu8",
+      "sha256": "3ad66bd4a5fd30eedd57b1f4e02645e3a99101cd3650887614b11d571b6ae53a",
+      "oracleProtocol": 69,
+      "rate": 250000,
+      "centerHz": 868400000
+    },
+    {
+      "name": "wh1050-868b",
+      "path": "tests/fineoffset/fineoffset_wh1050/02_TFA_STRATOS_35_1077/g002_868.4M_250k.cu8",
+      "sha256": "fc0797c23f67e1efe461a85f2f7f8d595060f151791fdf962885dd0f8f5e8f71",
+      "oracleProtocol": 69,
+      "rate": 250000,
+      "centerHz": 868400000
+    },
+    {
+      "name": "oregon-wgr968",
+      "path": "tests/oregon_scientific/WGR968/gfile004.cu8",
+      "sha256": "4535a18fd39870e2f8af7bc2c86dd90e5a8ea9b96b6dfc2292e1492c65bc3603",
+      "oracleProtocol": 12,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "oregon-bthr",
+      "path": "tests/oregon_scientific/BTHR918/BTHR918.cu8",
+      "sha256": "c3d230e106fc9e3b0d6baa994eee09c4aa36afc43431b8ca5f335e7324fb7b4a",
+      "oracleProtocol": 12,
+      "rate": 250000,
+      "centerHz": 433920000
+    },
+    {
+      "name": "acurite986neg",
+      "path": "tests/acurite/Acurite_986/Acurite_986_neg5f_lowbatt.cu8",
+      "sha256": "08625f8ecdc821eaefa5539fc44ababe845373e7182e1f3f2a7d1fde6861a516",
+      "oracleProtocol": 41,
+      "rate": 250000,
+      "centerHz": 433920000,
+      "negative": "Only incomplete 39-bit CRC rows; oracle may infer a bit, Zare must not."
+    },
+    {
+      "name": "tx141th",
+      "path": "tests/lacrosse/tx141th-bv2/tx141th-bv2-0001.cu8",
+      "sha256": "0089bc03e109c8b2bdbc3d5586b250d1c23cde4ecbceb41907bd96a0dd779692",
+      "oracleProtocol": 73,
+      "rate": 250000,
+      "centerHz": 433920000,
+      "negative": "Fixture does not decode with the pinned TX141 PWM oracle; retain as unrelated modulation rejection."
+    },
+    {
+      "name": "wh1080-868",
+      "path": "tests/fineoffset/fineoffset_wh1080/05/g001_868.18M_1000k.cu8",
+      "sha256": "bcefa71629d035f1fc9526fa24a6e93a332acdcfc7365de56b9242b8f47cb23f",
+      "oracleProtocol": 32,
+      "rate": 1000000,
+      "centerHz": 868180000,
+      "negative": "FSK time message; OOK-only decoder must not report a measurement."
+    }
+  ]
+}

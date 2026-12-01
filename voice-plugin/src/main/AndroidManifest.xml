@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries><package android:name="dev.carpathian.sdr" /></queries>
+    <application android:label="Zare Voice" android:allowBackup="false" android:supportsRtl="true">
+        <activity android:name=".VoiceInfoActivity" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity>
+        <service android:name=".VoiceCodecService" android:exported="true" />
+    </application>
+</manifest>

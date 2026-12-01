@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/merbanan/rtl_433",
+  "commit": "f35183aaf1d2d905d422fd70bcae4eb7349d6186",
+  "sha256": "6920df3b291359ed36fd9ba04d9cf67d82a235f609612071d3208f925b85523f",
+  "license": "GPL-2.0-or-later, reference tool only",
+  "runtimeDependency": false
+}

@@ -1,0 +1,4 @@
+<!-- Merge inside the existing <application>; do not create a new application ID or signing key. -->
+<activity xmlns:android="http://schemas.android.com/apk/res/android"
+    android:name="dev.carpathian.sdr.rsp.RspProbeActivity"
+    android:exported="false" />

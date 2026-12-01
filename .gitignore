@@ -1,0 +1,50 @@
+.gradle/
+.idea/
+**/build/
+**/.cxx/
+local.properties
+*.iml
+
+# Keep signing backup private and separate from source.
+/signing/
+
+# Optional external test captures: fetch locally; never publish without a license.
+tools/ism/vendor/captures/*
+!tools/ism/vendor/captures/SOURCES.json
+core/src/test/resources/decoders/ism/*.cu8
+
+.kotlin/
+
+# Private keys, credentials, local exports and generated packages.
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.jceks
+*.bks
+*.pkcs12
+*.pk8
+*.pkcs8
+*.pem
+*.key
+*[Pp][Rr][Ii][Vv][Aa][Tt][Ee]-[Bb][Aa][Cc][Kk][Uu][Pp]*
+*signing-backup*
+*keystore-backup*
+*store-password*
+*key-password*
+*store_password*
+*key_password*
+.env
+.env.*
+!.env.example
+*.apk
+*.aab
+*.apks
+*.log
+__pycache__/
+*.pyc
+
+# Local build-kit output, private development guides and validation receipts.
+/.zare-dev/
+/releases/
+/validation/

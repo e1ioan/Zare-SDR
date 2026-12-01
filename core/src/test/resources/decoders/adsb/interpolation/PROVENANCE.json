@@ -1,0 +1,36 @@
+{
+  "generator": "tools/adsb/make_interpolation_fixtures.py",
+  "synthetic": true,
+  "license": "GPL-3.0-or-later",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "frames": [
+    "8D4840D6202CC371C32CE0576098",
+    "8D40621D58C382D690C8AC2863A7",
+    "8D40621D58C386435CC412692AD6",
+    "8D485020994409940838175B284F"
+  ],
+  "seed": 109013,
+  "results": [
+    {
+      "file": "smeared-2000000.cu8",
+      "sha256": "e2113d183e21390b00d4ca76f38a5125ac5b215348c31897eed5d46519547dee",
+      "expectedFrames": 16
+    },
+    {
+      "file": "bad-crc-2000000.cu8",
+      "sha256": "49ec359ad2d991def7a7fe52854858735aea09fd07f97bfaab6f7c590b1430e8",
+      "expectedFrames": 0
+    },
+    {
+      "file": "smeared-2048000.cu8",
+      "sha256": "2d416e48793f0a3a9283668ceb2392fda89e0353d220e9584d3bcc6ab85ad5f9",
+      "expectedFrames": 16
+    },
+    {
+      "file": "bad-crc-2048000.cu8",
+      "sha256": "28024009601638dab5c5556e4530c3532e8dd0b0836fa65d0bb7ef303e2a4831",
+      "expectedFrames": 0
+    }
+  ]
+}

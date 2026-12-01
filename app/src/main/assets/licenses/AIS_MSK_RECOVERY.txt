@@ -1,0 +1,28 @@
+AIS coherent burst recovery — GPL-3.0-or-later
+
+The phase-axis projection, exponentially averaged absolute projection scores,
+local neighboring-axis search, delayed sign history, and MSK de-rotation method in
+app/src/main/cpp/consumers/ais_msk_recovery.h are adapted from:
+
+AIS-catcher Source/DSP/Demod.cpp and Demod.h, PhaseSearchEMA::Receive
+Copyright (c) 2021-2026 jvde.github@gmail.com
+GPL version 3, or (at your option) any later version.
+https://github.com/jvde-github/AIS-catcher
+Pinned revision: 42e3c297bc57e5487876331f2a5117650b511e26
+Complete corresponding upstream source is retained in:
+tools/ais/vendor/AIS-catcher-test-source.tar.gz
+SHA-256: 903f3546ced68e9a393363e0489965cc8007d075a038ea9bd7069c25719d4a09
+
+Zare adaptations: bounded burst storage, carrier/timing hypothesis bank,
+allocation-free fixed transfer records, original source-clock mapping, finite EOF,
+preamble/FCS checks, channel/epoch gates and integration with the existing parser.
+The rest of AIS-catcher is not linked into Zare. The standalone executable remains
+an independent, separately built test oracle; its source and license are unchanged.
+No gr-ais/pyais implementation is copied into runtime.
+
+This program is free software: you can redistribute it and/or modify it under the
+terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later version.
+It is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY;
+without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR
+PURPOSE. See the complete license in LICENSE and licenses/GPL-3.0.txt (if supplied).

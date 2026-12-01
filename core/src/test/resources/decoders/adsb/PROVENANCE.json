@@ -1,0 +1,86 @@
+{
+  "description": "Supplemental synthesis; dump1090 independent oracle required",
+  "references": [
+    "https://mode-s.org/1090mhz/content/ads-b/2-identification.html",
+    "https://mode-s.org/1090mhz/content/ads-b/3-airborne-position.html",
+    "https://mode-s.org/1090mhz/content/ads-b/5-airborne-velocity.html"
+  ],
+  "fixtures": [
+    {
+      "file": "clean-2000000.cu8",
+      "sha256": "8c3564a858c14d3f877d7633bed2cd15c88f55488fd72aecdffc82a36af3197f",
+      "rate": 2000000,
+      "center": 1090000000,
+      "format": "CU8",
+      "synthetic": true,
+      "clockDriftPpm": 0,
+      "carrierOffsetHz": 0,
+      "noiseSigma": 0,
+      "samplePhase": 0,
+      "frames": [
+        "8D4840D6202CC371C32CE0576098",
+        "8D40621D58C382D690C8AC2863A7",
+        "8D40621D58C386435CC412692AD6",
+        "8D485020994409940838175B284F",
+        "8DA05F219B06B6AF189400CBC33F"
+      ]
+    },
+    {
+      "file": "clean-2048000.cu8",
+      "sha256": "9259185354b0ecd8ee7b70712df2137731070fa1874796f801059d90efa0b9bb",
+      "rate": 2048000,
+      "center": 1090000000,
+      "format": "CU8",
+      "synthetic": true,
+      "clockDriftPpm": 0,
+      "carrierOffsetHz": 0,
+      "noiseSigma": 0,
+      "samplePhase": 0,
+      "frames": [
+        "8D4840D6202CC371C32CE0576098",
+        "8D40621D58C382D690C8AC2863A7",
+        "8D40621D58C386435CC412692AD6",
+        "8D485020994409940838175B284F",
+        "8DA05F219B06B6AF189400CBC33F"
+      ]
+    },
+    {
+      "file": "impaired-2048000.cu8",
+      "sha256": "c6a9525d2a6e549e40bdfbbc9068f71935b2461bd99bd1779659683f52df8b32",
+      "rate": 2048000,
+      "center": 1090000000,
+      "format": "CU8",
+      "synthetic": true,
+      "clockDriftPpm": 25,
+      "carrierOffsetHz": 35000,
+      "noiseSigma": 2,
+      "samplePhase": 0.05,
+      "frames": [
+        "8D4840D6202CC371C32CE0576098",
+        "8D40621D58C382D690C8AC2863A7",
+        "8D40621D58C386435CC412692AD6",
+        "8D485020994409940838175B284F",
+        "8DA05F219B06B6AF189400CBC33F"
+      ]
+    },
+    {
+      "file": "stress-2048000.cu8",
+      "sha256": "f89818180a3acfdf6fe4e3e89d90dcb1fcf25ee9fa6d134612c1be133b1505e4",
+      "rate": 2048000,
+      "center": 1090000000,
+      "format": "CU8",
+      "synthetic": true,
+      "clockDriftPpm": 25,
+      "carrierOffsetHz": 35000,
+      "noiseSigma": 2,
+      "samplePhase": 0.19,
+      "frames": [
+        "8D4840D6202CC371C32CE0576098",
+        "8D40621D58C382D690C8AC2863A7",
+        "8D40621D58C386435CC412692AD6",
+        "8D485020994409940838175B284F",
+        "8DA05F219B06B6AF189400CBC33F"
+      ]
+    }
+  ]
+}

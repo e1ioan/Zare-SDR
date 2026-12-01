@@ -1,0 +1,75 @@
+{
+  "reason": "No explicit redistribution license identified for recordings; fetch only for local tests. These and their resampled CU8 derivatives are excluded from public source.",
+  "files": [
+    {
+      "path": "tools/ism/vendor/captures/nexus.cu8",
+      "url": "https://raw.githubusercontent.com/merbanan/rtl_433_tests/1aa8c29d6b9383739d1aeed495dbc5069b704392/tests/nexus/01/gfile001.cu8",
+      "sha256": "e4a27a908b69e20fc416d84492608226b42db77f53a3f6d9dd5c3b4c951c2598",
+      "bytes": 524288
+    },
+    {
+      "path": "tools/ism/vendor/captures/rubicson.cu8",
+      "url": "https://raw.githubusercontent.com/merbanan/rtl_433_tests/1aa8c29d6b9383739d1aeed495dbc5069b704392/tests/rubicson/02/ch1-26.8-433.92M_250k.cu8",
+      "sha256": "65d0e7d21d7b0561c723fb868adf53f199482694ba7834a8cc7de11d6fe3af9a",
+      "bytes": 393216
+    },
+    {
+      "path": "tools/ism/vendor/captures/bresser.cu8",
+      "url": "https://raw.githubusercontent.com/merbanan/rtl_433_tests/1aa8c29d6b9383739d1aeed495dbc5069b704392/tests/bresser_3ch/gfile001.cu8",
+      "sha256": "aa0bf0ba8cd03dbccb6e5a9cbadb4876c69e1392897a77d787c92dbda68bdf15",
+      "bytes": 393216
+    },
+    {
+      "path": "tools/ism/vendor/captures/wh2.cu8",
+      "url": "https://raw.githubusercontent.com/merbanan/rtl_433_tests/1aa8c29d6b9383739d1aeed495dbc5069b704392/tests/fineoffset/fineoffset_wh2/01/gfile001.cu8",
+      "sha256": "b68fa16227ebb86e77f70f17409f9ce59d1542d787d002c9295afcb50ef71393",
+      "bytes": 131072
+    },
+    {
+      "path": "tools/ism/vendor/captures/wh2a.cu8",
+      "url": "https://raw.githubusercontent.com/merbanan/rtl_433_tests/1aa8c29d6b9383739d1aeed495dbc5069b704392/tests/fineoffset/fineoffset_wh2A/01/g001_433.92M_250k.cu8",
+      "sha256": "b392fe8ed2a2a3851922700f11638127d9361aa5cf07df289ea39857057743af",
+      "bytes": 131072
+    },
+    {
+      "path": "tools/ism/vendor/captures/wh5.cu8",
+      "url": "https://raw.githubusercontent.com/merbanan/rtl_433_tests/1aa8c29d6b9383739d1aeed495dbc5069b704392/tests/fineoffset/fineoffset_wh2/02/g007_433.92M_250k.cu8",
+      "sha256": "574610f047ff6bc29561d437b5006fdb03ba03659123085dffc4171426d8ee85",
+      "bytes": 131072
+    }
+  ],
+  "derivedFiles": [
+    {
+      "path": "core/src/test/resources/decoders/ism/nexus-1024000.cu8",
+      "sha256": "be77b38a990dc91332d1c9a708dd109917d5fc7cfffb08d158d8c600f836d4d5"
+    },
+    {
+      "path": "core/src/test/resources/decoders/ism/nexus-2048000.cu8",
+      "sha256": "b73442deca295d76e363bb448ea88016724c41b170f6f9fd46947c42c373d3dd"
+    },
+    {
+      "path": "core/src/test/resources/decoders/ism/rubicson-1024000.cu8",
+      "sha256": "f6b2c5c29a25bae2d4c392f3a5c828636308cea175d41efa0a22b0d4fe03da64"
+    },
+    {
+      "path": "core/src/test/resources/decoders/ism/bresser-1024000.cu8",
+      "sha256": "539042dee8ab301bd2b17c1d521e19076dd3fb8591684d59a23155f2245daf8f"
+    },
+    {
+      "path": "core/src/test/resources/decoders/ism/wh2-1024000.cu8",
+      "sha256": "56b7f6fe2ba10a3de4696b9cf3852e47e998d0e10d827667242889f674258621"
+    },
+    {
+      "path": "core/src/test/resources/decoders/ism/wh2-2048000.cu8",
+      "sha256": "d5c5b0ae58fa45d02be961696d0ba416d27baf5aa627888be0cee4abe9e05d7e"
+    },
+    {
+      "path": "core/src/test/resources/decoders/ism/wh2a-1024000.cu8",
+      "sha256": "71aeda89de0221f766bd82c9e50f6312b1dfaf6629711b529729c24fbc53624a"
+    },
+    {
+      "path": "core/src/test/resources/decoders/ism/wh5-1024000.cu8",
+      "sha256": "1b9341824eddcc0dfe25f8baf5faad116042f870e741fa93d8702e58f236ffe4"
+    }
+  ]
+}

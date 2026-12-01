@@ -1,0 +1,20 @@
+{
+  "commit": "1bd5af52f389f0150bda566437e7d5e17e11fc7f",
+  "oracleCommit": "f35183aaf1d2d905d422fd70bcae4eb7349d6186",
+  "caseColumns": ["name", "path", "rate", "centerHz", "oracleProtocol", "oracleDistinctReports", "sha256"],
+  "cases": [
+    ["bresser5a", "tests/bresser_5in1/01/g001_868.3M_250k.cu8", 250000, 868300000, 119, 1, "87ef982264b782985188ca3f4d03ddb3ea466bd4c065cdc98e8f1e4e6c74431a"],
+    ["bresser5b", "tests/bresser_5in1/01/g002_868.3M_250k.cu8", 250000, 868300000, 119, 1, "a050b153c7f8c6fd223a7f7d35963cb12fcd69384872215f7d8b18883aed5e2d"],
+    ["bresser6a", "tests/bresser_6in1/01/g002_868.3M_1000k.cu8", 1000000, 868300000, 172, 1, "9bbb915498a90b48981337b3c7917e016a9cee478b04ce49c7ef4fb2deb05e75"],
+    ["bresser6b", "tests/bresser_6in1/01/g004_868.3M_1000k.cu8", 1000000, 868300000, 172, 1, "30a8765bc14be086494b6644d445393f35d324fee159c25b7e8c6db25d5fb80a"],
+    ["bresser6c", "tests/bresser_6in1/01/g006_868.3M_1000k.cu8", 1000000, 868300000, 172, 1, "931704834df1765c62ff7dc0fad5c8db205e6f7316e7ae62352ba24a074691cc"],
+    ["bresser6d", "tests/bresser_6in1/01/g007_868.3M_1000k.cu8", 1000000, 868300000, 172, 1, "5489cbe7665fd6f234a732e5eb72c8dd19dea0a9d5024f7e50bac31d0cc1b2f9"],
+    ["wh51a", "tests/fineoffset/fineoffset_wh51/01/g004_433.872M_250k.cu8", 250000, 433872000, 142, 1, "e906997c47b97aa82d0039edd7909c3c690dfe540302e00ce564f044a5956e39"],
+    ["wh51b", "tests/fineoffset/fineoffset_wh51/01/g005_433.872M_250k.cu8", 250000, 433872000, 142, 1, "f5d4237eec4cbea7fbd7a93f7db5c0aed7fb68172bf3ce4731818ba9eca46c82"],
+    ["mbusa", "tests/m-bus/01/g002_868.95M_1200k.cu8", 1200000, 868950000, 104, 1, "e8be9d8387f41679baba10caf6131cfff1294857a0d8fc553bed84e298d838f8"],
+    ["mbusb", "tests/m-bus/01/g003_868.95M_1200k.cu8", 1200000, 868950000, 104, 1, "a755533f4e9aea4ebf7999909317ead42cdb15708ea777d861bc082c10d0e75f"],
+    ["mbusc", "tests/m-bus/01/g007_868.95M_1200k.cu8", 1200000, 868950000, 104, 1, "60d0b8936cbf55ee2bc230ac13fe6f3506576a9e280d53dff79045d3e9f33016"],
+    ["mbusd", "tests/m-bus/01/g008_868.95M_1200k.cu8", 1200000, 868950000, 104, 1, "4821f3dd2b25108043c0984eb8a774946650a70a85d001b182c0a71a0b5abee4"],
+    ["mbuse", "tests/m-bus/01/g011_868.95M_1200k.cu8", 1200000, 868950000, 104, 2, "b1d5ae3565fbc39b1abcaf0ea893c1fc0308c93418eeb84bd8c2a4d8fa622320"]
+  ]
+}

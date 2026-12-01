@@ -1,0 +1,17 @@
+[
+  {
+    "file": "MapLibre-Android-THIRD-PARTY.md",
+    "source": "https://raw.githubusercontent.com/maplibre/maplibre-native/android-v13.7.1/platform/android/LICENSE.md",
+    "sha256": "db3cc41e2c79f394a1dddd890c55c263426175029a898d5167820498ddebf152"
+  },
+  {
+    "file": "MapLibre-Core-THIRD-PARTY.md",
+    "source": "https://raw.githubusercontent.com/maplibre/maplibre-native/android-v13.7.1/LICENSES.core.md",
+    "sha256": "751ce813c861e62623cceffc394d9dc2ec7401735761eb58c93610a3dece25ba"
+  },
+  {
+    "file": "MapLibre-Gestures-LICENSE.txt",
+    "source": "https://raw.githubusercontent.com/maplibre/maplibre-gestures-android/0.0.4/LICENSE.md",
+    "sha256": "e82169bcba4d61ddb2d838aa154d153517e227efb07a60668efbcc472b18773f"
+  }
+]

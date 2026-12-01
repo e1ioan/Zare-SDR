@@ -1,0 +1,486 @@
+{
+  "dsdcc": {
+    "repository": "https://github.com/f4exb/dsdcc",
+    "commit": "f27b32d2df131ae3a376fe72d3fb880ae1f9ede1",
+    "license": "GPL-3.0-only conservatively retained for adopted files; upstream headers are incomplete after \"or\""
+  },
+  "mbelib": {
+    "repository": "https://github.com/szechyjs/mbelib",
+    "commit": "9a04ed5c78176a9965f3d43f7aa1b1f5330e771f",
+    "license": "ISC; upstream patent notice retained separately"
+  },
+  "mmdvm_oracle": {
+    "repository": "https://github.com/g4klx/MMDVMHost",
+    "commit": "94d81993023fe26a56fd4960fd0f94f4c024b31b",
+    "license": "GPL-2.0-or-later; test-only external checkout"
+  },
+  "jmbe_oracle": {
+    "repository": "https://github.com/DSheirer/jmbe",
+    "commit": "4d648590a9ff8982400820abcb7af166cc151bbc",
+    "license": "GPL-3.0-or-later; test-only external checkout"
+  },
+  "fixture": {
+    "name": "dmr_it_8.dis",
+    "sha256": "92c82c2fd682ece25bbba536cd1f02f703058c6b73ccd8c36cab48a2f89af3c9",
+    "bytes": 1917952,
+    "sampleRate": 48000,
+    "format": "S16LE mono discriminator",
+    "source": "dsdcc samples at pinned revision",
+    "redistribution": "No explicit recording-specific grant established. Test download only; excluded from source/APK/audio deliverables.",
+    "expected": {
+      "slot": 2,
+      "colorCode": 4,
+      "sourceId": 2222223,
+      "destination": 19535,
+      "lc": "000000004c4f21e88f"
+    }
+  },
+  "test_jars": [
+    {
+      "name": "JLargeArrays.jar",
+      "sha256": "25d38ac08fed4a8ec14059cf62191fc0af011c9a1200f2e61aca2fca7e83388e"
+    },
+    {
+      "name": "JTransforms.jar",
+      "sha256": "d9dffa3e27793040dccb97b054d95267df46e669c396bf1ca4f3b085069bc2d5"
+    },
+    {
+      "name": "commons-math3.jar",
+      "sha256": "dcf9768726b82e8d7b8a928447b08bca7cfe2773d5120a63a41ec224207c1a29"
+    },
+    {
+      "name": "slf4j-api.jar",
+      "sha256": "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832"
+    }
+  ],
+  "files": [
+    {
+      "path": "native/vendor/dsdcc-dmr/dmr.cpp",
+      "sha256": "f48cb70f366fee7584d01995723d8fd169302e27b34aff4e5a05a3fe302cf192",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dmr.cpp",
+      "modified": true
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dmr.h",
+      "sha256": "2d3f126ca6887c6c263915af6ea6b64df6e35fc0b70a640fec478e5761a55884",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dmr.h",
+      "modified": true
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/doublebuffer.h",
+      "sha256": "618ae80f91f34a1f7026836c186e7f2078d6dc407818cec1517acddc245ec87e",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "doublebuffer.h",
+      "modified": true
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_decoder.cpp",
+      "sha256": "ea330e8f10f697d1f0bb9dfaabf70b8cc58d9b68bf5f2180453fafccbca9b4df",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_decoder.cpp",
+      "modified": true
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_decoder.h",
+      "sha256": "bf4539d46fd4ea25af8a994e34037ba03c987a3cbebc626213aaffd829f4978d",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_decoder.h",
+      "modified": true
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_filters.cpp",
+      "sha256": "d3f415aad6229eadcd9288067732691c5b6a2423323485d084ad12ce49329076",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_filters.cpp",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_filters.h",
+      "sha256": "1f4493d352cd6a332fd16d615eead60e2ea3adc7b86de731060a80681b9417f9",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_filters.h",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_logger.cpp",
+      "sha256": "0126cf58f1a65b6e2355d3799e142c0f87ca182fb9e70f84f529f2b2e5b7129c",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_logger.cpp",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_logger.h",
+      "sha256": "6cc033f33e50477bea6a00b7cea54e77f2eaac2d3595e80cf9e532de6ec76ce7",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_logger.h",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_mbe.cpp",
+      "sha256": "1df80b59a52bcddb6ca54d17de384b55d4736a537d3d712ff2f1e6945f57199f",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_mbe.cpp",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_mbe.h",
+      "sha256": "bc39db6597f7c00bf975083e29fed8613053d9d2f21d1d92cc7922be70aa0164",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_mbe.h",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_opts.cpp",
+      "sha256": "9349f89e1cd1c03910e879d21ab426c0b542ace5b0f290bbe33de006fc6fec57",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_opts.cpp",
+      "modified": true
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_opts.h",
+      "sha256": "443ec80d8d065c61b23ef2119a5723e70bf1a85d96438a64dee47206fdb17e02",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_opts.h",
+      "modified": true
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_state.cpp",
+      "sha256": "f1c481be6a4d88444d712bbf1b876994a5384c52b355d2bf9542120bf493e86a",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_state.cpp",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_state.h",
+      "sha256": "6cab93a6153ac138148aa64e92ffce2bbce835f416a6adfb85f5e34871989fe3",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_state.h",
+      "modified": true
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_symbol.cpp",
+      "sha256": "27daba220fc94aa4f71eb492a9e85eae33d780813779613238e4456b311da85a",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_symbol.cpp",
+      "modified": true
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_symbol.h",
+      "sha256": "ee5204e67031a7d36ea34a0d30aa4a9c200317b321de42c7ff5afefe508f9b57",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_symbol.h",
+      "modified": true
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_sync.cpp",
+      "sha256": "12216b69a1184279bad21cc4baff3b4cd29a243c4b513f98399a076799dd46a6",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_sync.cpp",
+      "modified": true
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_sync.h",
+      "sha256": "1fe2a300828a9d3d448ec284b5dae57e63f3af0c5bd890e5a610c149321fc49f",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_sync.h",
+      "modified": true
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_upsample.cpp",
+      "sha256": "ed8ee59cca949f499b6c7da8607eec421a1c967de18f98b74aa8e7ced88e476f",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_upsample.cpp",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/dsd_upsample.h",
+      "sha256": "065a0781bb04cf0597bc961db90ae94092534c3fbf9dab3ce53449da9b7b9f17",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "dsd_upsample.h",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/export.h",
+      "sha256": "040c0c14fc31731bff53eea141658cac7b9166bb8ca105119311d83f46590f1f",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "export.h",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/fec.cpp",
+      "sha256": "b44013fbad0c678e5b4f86c4ebb33f34d0e2a0080363c2da5b3bbcb643bc5b7a",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "fec.cpp",
+      "modified": true
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/fec.h",
+      "sha256": "a451a9ccec74f6a938f9d19f4e55faf7ebff9c1596f245be32fe69e47ddfeeda",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "fec.h",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/iirfilter.h",
+      "sha256": "747a3bbf15e9ccd9499b03fdb0b1ede07a738a2bd5c85c8e8e5a78fac1ffda2d",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "iirfilter.h",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/phaselock.cpp",
+      "sha256": "c189323c9bcd7825af4037bad2c63312ce1c8ced512ad2fa42bfe10716d0a18f",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "phaselock.cpp",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/phaselock.h",
+      "sha256": "71effa71a1bbad524732761162a589d31efec1faeaa43a54d027a6c506ff084d",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "phaselock.h",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/dsdcc-dmr/runningmaxmin.h",
+      "sha256": "fd587a785255fd3f3570b0e3bc7224c30a2c0f267bfe31d706f1e7f97c516e17",
+      "license": "GPL-3.0-only (conservative)",
+      "upstream": "runningmaxmin.h",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/mbelib/COPYRIGHT",
+      "sha256": "59df7c481fca54d6ccab5ef36fe1ae6a8217b7f5e13ee4d18f63684a29871b8b",
+      "license": "ISC",
+      "upstream": "COPYRIGHT",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/mbelib/README.md",
+      "sha256": "41a181b300e6fc6c784a03095a1be23c4eaaaf603b330ad16de48ae12187882e",
+      "license": "ISC",
+      "upstream": "README.md",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/mbelib/ambe3600x2450.c",
+      "sha256": "ff916e187b6bd9cdd9b81610809134bf6e2cd1840b32c3cf338f331f597c42d3",
+      "license": "ISC",
+      "upstream": "ambe3600x2450.c",
+      "modified": true
+    },
+    {
+      "path": "native/vendor/mbelib/ambe3600x2450_const.h",
+      "sha256": "cb02e200baa88e7cda37b9dc57085fd942a9f2911e9707e5c5f998de57f2361a",
+      "license": "ISC",
+      "upstream": "ambe3600x2450_const.h",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/mbelib/ecc.c",
+      "sha256": "ea2dfd7d7b2f00ac640e2b0b215ddcf97425c4a822b74811120c7ae7a7fef88a",
+      "license": "ISC",
+      "upstream": "ecc.c",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/mbelib/ecc_const.h",
+      "sha256": "8bd6b61dce5684e92dfbe3f5e4ddfce522dc5be3e3387a99361e645f9e60f153",
+      "license": "ISC",
+      "upstream": "ecc_const.h",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/mbelib/mbelib.c",
+      "sha256": "afefcafedbbefd15bddd57c2c1d6d8e194cebdf544deddff0b647457139a8744",
+      "license": "ISC",
+      "upstream": "mbelib.c",
+      "modified": true
+    },
+    {
+      "path": "native/vendor/mbelib/mbelib.h",
+      "sha256": "be480617bb4750d2a6ed493b24a80c9e958c60ff3dd58c928fc348b5a46d312e",
+      "license": "ISC",
+      "upstream": "mbelib.h",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/mbelib/mbelib_const.h",
+      "sha256": "656718c330e5170b2fa5979d9b28bfb96f970f5af7211f29b450481afbe4d07d",
+      "license": "ISC",
+      "upstream": "mbelib_const.h",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/tiny-aes/aes.c",
+      "sha256": "f7f78b44654efd3542b6886923dd05194286807ebcfeb078ea05d21fe901ee9e",
+      "license": "Unlicense",
+      "upstream": "aes.c",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/tiny-aes/aes.h",
+      "sha256": "9f74a4de3bd11621ff6e8fb9b352b060f699e6c1c67f81a22d104aacad61a23b",
+      "license": "Unlicense",
+      "upstream": "aes.h",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/tiny-aes/unlicense.txt",
+      "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c",
+      "license": "Unlicense",
+      "upstream": "unlicense.txt",
+      "modified": false
+    },
+    {
+      "path": "native/vendor/mbelib/imbe7200x4400.c",
+      "sha256": "b18c36db42aba6ba2efe0553dee698af47734302ec712ea692ed5cfb0e7a51e7",
+      "license": "ISC",
+      "upstream": "imbe7200x4400.c",
+      "modified": true
+    },
+    {
+      "path": "native/vendor/mbelib/imbe7200x4400_const.h",
+      "sha256": "62982451d7c23d3d6d255bf1dff34c4bdcf9c40e0aa04b7f5f40393705924737",
+      "license": "ISC",
+      "upstream": "imbe7200x4400_const.h",
+      "modified": false
+    }
+  ],
+  "oracle_json_header_sha256": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63",
+  "qualification_expected": {
+    "input": {
+      "samples": 958976,
+      "frames": 948,
+      "output1": 0,
+      "output2": 795,
+      "suppressed": 153,
+      "concealed": 3,
+      "crc_fail": 0,
+      "signaling_fail": 10,
+      "output_drop": 0
+    },
+    "pcmSha256": "baaec3e903a153fa28a6393b1c7696123536c01a78cc35e9bd985215c6c0e4df",
+    "lcMatches": 44,
+    "ambeParameterMatches": 793,
+    "unreliableAmbeFrames": 2,
+    "lcRawRejected": 1,
+    "lcRepairedVerified": 1
+  },
+  "auxiliary_lc_continuation": {
+    "max_auxiliary_superframes": 6,
+    "max_voice_validation_age_discriminator_samples": 120960,
+    "max_voice_frame_gap_discriminator_samples": 4320,
+    "supported_aux_flco": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "note": "Auxiliary messages cannot establish or renew caller/privacy context. Data boundaries, failed validation, color changes, source resets and time/frame gaps prevent inheritance."
+  },
+  "auxiliary_fixture_sha256": {
+    "aux-periodic": "906a93eb6ccad2aae039326a9860456fad1685fb539b20a8ba2b953bcc355b65",
+    "aux-orphan": "106a5ca990d664e50931816a0c65a5d8ace0cb03f8607b5166d82e09a03df580",
+    "aux-expire": "50f302e169a58e9fdc76b0c3d080559f13c1cf64a2ea25419371b26ec23fbb2c",
+    "aux-protected": "9327a16eb9840629d06ba52b4e73051c4c841821044b0dd85f0d9d1f56c41c27",
+    "aux-transition": "7e058150d78b297bbbf568b96223c1cfbfadae1a555eec7349068272a09920a7",
+    "aux-corrupt": "cf50f3e157063e870e63e2594b6897ae3afa8655aa47dddac2162080bea560c3",
+    "aux-header": "4fce7dd602b7c0d62fb00d72f11bc22270fd489e4ec73384d0701cd61ed597cb"
+  },
+  "qualification_previous": {
+    "input": {
+      "samples": 958976,
+      "frames": 948,
+      "output1": 0,
+      "output2": 777,
+      "suppressed": 171,
+      "concealed": 3,
+      "crc_fail": 1,
+      "signaling_fail": 10,
+      "output_drop": 0
+    },
+    "pcmSha256": "c3809a7d6e49b6195e9a69547da7cd434c3e88b16e11e922140176c9891f1ef3",
+    "lcMatches": 44,
+    "ambeParameterMatches": 775,
+    "unreliableAmbeFrames": 2
+  },
+  "qualification_change": "DMR matched RRC (4800 symbols/s, alpha0.2,71 taps) and bounded BS sync-trained fractional sampling/levels. Reference retains795 frames and independent44+1 LC /793+2 AMBE results; PCM intentionally changes. Ordered exact9-parameter agreement with separate DSD-FME improves769 to776/795; agreement is not transmitted ground truth. Motorola FID0x10 FLCO0 supported with all prior checksum/privacy gates.",
+  "bounded_bptc_recovery": {
+    "ownedImplementation": "native/dmr/dmr_bptc.h",
+    "maximumWholeBlockFlips": 3,
+    "lookupBytes": 131072,
+    "checks": "Existing row/column parity, LC checksum and identity/privacy checks remain authoritative; on no radius-three match original bits go to unchanged row decoder."
+  },
+  "matched_symbol_recovery": {
+    "firTaps": 71,
+    "symbolRate": 4800,
+    "inputRate": 48000,
+    "rollOff": 0.2,
+    "historySamples": 1024,
+    "phaseCandidates": 33,
+    "phaseStepSamples": 0.25,
+    "maxNormalizedSyncError": 0.16,
+    "maxBurstLookbackSymbols": 90,
+    "supportedMotorolaFlco": [
+      0
+    ],
+    "acquisitionPolicy": "Legacy filter/PLL retained for unknown/MS/direct. Parallel bounded RRC sample history is selected only after a recognized BS sync trains successfully; one protocol decoder/vocoder."
+  },
+  "tiny_aes": {
+    "repository": "https://github.com/kokke/tiny-AES-c",
+    "commit": "23856752fbd139da0b8ca6e471a13d5bcc99a08d",
+    "license": "Unlicense",
+    "localModifications": "None; compile separate AES128/AES256 variants with CBC=0 CTR=0 ECB=1 and isolated symbols; project aes_variant.c wraps block encryption for OFB"
+  },
+  "aes_profile_reference": {
+    "repository": "https://github.com/lwvmobile/dsd-fme",
+    "commit": "587181f4dea29f1ce73758f7f0e6f940b5c5a028",
+    "files": [
+      "src/dmr_pi.c",
+      "src/dsd_mbe.c",
+      "src/dmr_dburst.c"
+    ],
+    "usage": "Research reference only, no linked/imported FME code. Original Zare profile implementation checked against independent OpenSSL ciphertext."
+  },
+  "arc4_profile_reference": {
+    "repository": "https://github.com/lwvmobile/dsd-fme",
+    "commit": "587181f4dea29f1ce73758f7f0e6f940b5c5a028",
+    "files": [
+      "src/dsd_mbe.c",
+      "src/dmr_pi.c",
+      "src/dmr_le.c"
+    ],
+    "usage": "Protocol research only; no code copied/linked. Original implementation checked with RFC6229 and independent OpenSSL ciphertext."
+  },
+  "arc4_profile": {
+    "algorithm": 33,
+    "manufacturer": 16,
+    "keyBytes": 5,
+    "miBytes": 4,
+    "discardBytes": 256,
+    "frameBytes": 7,
+    "framesPerSuperframe": 18,
+    "miPolynomial": "x^32+x^4+x^2+1; 32 shifts",
+    "lateEntry": false,
+    "vendorAliases": false
+  },
+  "sync_center_recovery": {
+    "scope": "BS-trained sync slicers use learned center; initial/MS/direct unchanged; FEC/privacy gates unchanged",
+    "preservedGolden": "795 clear reference frames and byte-identical PCM",
+    "captureFrameCounts": {
+      "ASDRIQ": {
+        "before": 628,
+        "after": 684
+      },
+      "SigMF": {
+        "before": 628,
+        "after": 738,
+        "eofWithheld": 9
+      }
+    }
+  }
+}

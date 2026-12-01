@@ -1,0 +1,198 @@
+--- a/fsk.c
++++ b/fsk.c
+@@ -129,7 +129,8 @@
+     assert( ((Fs/Rs)%P) == 0 );
+     assert( M==2 || M==4);
+     
+-    fsk = (struct FSK*) malloc(sizeof(struct FSK)); assert(fsk != NULL);
++    fsk = (struct FSK*) calloc(1, sizeof(*fsk));
++    if (!fsk) return NULL;
+      
+     // Need enough bins to with 10% of tone centre
+     float bin_width_Hz = 0.1*Rs;
+@@ -162,16 +163,16 @@
+     /* Set up rx state */
+     for(i=0; i<M; i++)
+         fsk->phi_c[i] = comp_exp_j(0);
+-    fsk->f_dc = (COMP*)malloc(M*fsk->Nmem*sizeof(COMP)); assert(fsk->f_dc != NULL);
++    fsk->f_dc = (COMP*)malloc(M*fsk->Nmem*sizeof(COMP)); if (!fsk->f_dc) goto fail;
+     for(i=0; i<M*fsk->Nmem; i++)
+         fsk->f_dc[i] = comp0();
+         
+-    fsk->fft_cfg = kiss_fft_alloc(Ndft,0,NULL,NULL); assert(fsk->fft_cfg != NULL);    
+-    fsk->Sf = (float*)malloc(sizeof(float)*fsk->Ndft); assert(fsk->Sf != NULL);
++    fsk->fft_cfg = kiss_fft_alloc(Ndft,0,NULL,NULL); if (!fsk->fft_cfg) goto fail;
++    fsk->Sf = (float*)malloc(sizeof(float)*fsk->Ndft); if (!fsk->Sf) goto fail;
+     
+     #ifdef USE_HANN_TABLE
+         #ifdef GENERATE_HANN_TABLE_RUNTIME
+-            fsk->hann_table = (float*)malloc(sizeof(float)*fsk->Ndft); assert(fsk->hann_table != NULL);
++            fsk->hann_table = (float*)malloc(sizeof(float)*fsk->Ndft); if (!fsk->hann_table) goto fail;
+             fsk_generate_hann_table(fsk);
+         #else
+             fsk->hann_table = NULL;
+@@ -193,11 +194,15 @@
+     
+     fsk->ppm = 0;
+     
+-    fsk->stats = (struct MODEM_STATS*)malloc(sizeof(struct MODEM_STATS)); assert(fsk->stats != NULL);
++    fsk->stats = (struct MODEM_STATS*)malloc(sizeof(struct MODEM_STATS)); if (!fsk->stats) goto fail;
+     stats_init(fsk);
+     fsk->normalise_eye = 1;
+     
+     return fsk;
++
++fail:
++    fsk_destroy(fsk);
++    return NULL;
+ }
+ 
+ /*---------------------------------------------------------------------------* \
+@@ -248,6 +253,7 @@
+ 
+ void fsk_destroy(struct FSK *fsk){
+     free(fsk->f_dc);
++    free(fsk->Sf);
+     free(fsk->fft_cfg);
+     free(fsk->stats);
+     free(fsk->hann_table);
+@@ -439,7 +445,7 @@
+     int Ndft = fsk->Ndft;
+     int Fs = fsk->Fs;
+     int nin = fsk->nin;
+-    size_t i,j;
++    int i,j;
+     float hann;
+     float max;
+     int imax;
+@@ -600,7 +606,7 @@
+     int P = fsk->P;
+     int Nmem = fsk->Nmem;
+     int M = fsk->mode;
+-    size_t i,j,m;
++    int i,j,m;
+     float ft1;
+     
+     COMP t[M];          /* complex number temps */
+@@ -884,8 +890,8 @@
+                */
+                ind = 2*P*i + neyeoffset + j*neyesamp_dec;
+                assert((i*M+m) < MODEM_STATS_ET_MAX);
+-               assert(ind < (nsym+1)*P);
+-               fsk->stats->rx_eye[i*M+m][j] = cabsolute(f_int[m][ind]);
++
++               fsk->stats->rx_eye[i*M+m][j] = (ind >= 0 && ind < (nsym+1)*P) ? cabsolute(f_int[m][ind]) : 0;
+             }
+         }
+     }
+--- a/horus_api.c
++++ b/horus_api.c
+@@ -43,6 +43,8 @@
+ struct horus {
+     int         mode;
+     int         verbose;
++    struct FSK initial_fsk;
++    COMP *demod_buffer;
+     struct FSK *fsk;                 /* states for FSK modem                */
+     int         Fs;                  /* sample rate in Hz                   */
+     int         mFSK;                /* number of FSK tones                 */
+@@ -124,8 +126,8 @@
+     int i, mask;
+     assert((mode == HORUS_MODE_RTTY_7N1) || (mode == HORUS_MODE_RTTY_7N2) || (mode == HORUS_MODE_RTTY_8N2) || (mode == HORUS_MODE_BINARY_V1) );// || (mode == HORUS_MODE_BINARY_V2_256BIT) || (mode == HORUS_MODE_BINARY_V2_128BIT));
+ 
+-    struct horus *hstates = (struct horus *)malloc(sizeof(struct horus));
+-    assert(hstates != NULL);
++    struct horus *hstates = (struct horus *)calloc(1, sizeof(*hstates));
++    if (!hstates) return NULL;
+ 
+     hstates->Fs = Fs; hstates->Rs = Rs; hstates->verbose = 0; hstates->mode = mode;
+ 
+@@ -309,6 +311,7 @@
+     hstates->fsk = fsk_create_hbr(hstates->Fs, hstates->Rs, hstates->mFSK, P, FSK_DEFAULT_NSYM, UNUSED, tx_tone_spacing);
+ 
+     // Set/disable the mask estimator depending on if tx_tone_spacing was provided (refer above)
++    if (!hstates->fsk) goto fail;
+     fsk_set_freq_est_alg(hstates->fsk, mask);
+ 
+     /* allocate enough room for two packets so we know there will be
+@@ -316,28 +319,37 @@
+     
+     hstates->rx_bits_len += hstates->fsk->Nbits;
+     hstates->rx_bits = (uint8_t*)malloc(hstates->rx_bits_len);
+-    assert(hstates->rx_bits != NULL);
++    if (!hstates->rx_bits) goto fail;
+     for(i=0; i<hstates->rx_bits_len; i++) {
+         hstates->rx_bits[i] = 0;
+     }
+ 
+     // and the same for soft-bits
+     hstates->soft_bits = (float*)malloc(sizeof(float) * hstates->rx_bits_len);
+-    assert(hstates->soft_bits != NULL);
++    if (!hstates->soft_bits) goto fail;
+     for(i=0; i<hstates->rx_bits_len; i++) {
+         hstates->soft_bits[i] = 0.0;
+     }
+ 
++    hstates->initial_fsk = *hstates->fsk;
++    hstates->demod_buffer = calloc(horus_get_max_demod_in(hstates), sizeof(COMP));
++    if (!hstates->demod_buffer) goto fail;
+     hstates->crc_ok = 0;
+     hstates->total_payload_bits = 0;
+     
+     return hstates;
++
++fail:
++    horus_close(hstates);
++    return NULL;
+ }
+ 
+ void horus_close (struct horus *hstates) {
+     assert(hstates != NULL);
+-    fsk_destroy(hstates->fsk);
++    if (hstates->fsk) fsk_destroy(hstates->fsk);
+     free(hstates->rx_bits);
++    free(hstates->soft_bits);
++    free(hstates->demod_buffer);
+     free(hstates);
+ }
+ 
+@@ -827,7 +839,7 @@
+     /* Note: allocating this array as an automatic variable caused OSX to
+        "Bus Error 10" (segfault), so lets malloc() it. */
+     
+-    COMP *demod_in_comp = (COMP*)malloc(sizeof(COMP)*hstates->fsk->nin);
++    COMP *demod_in_comp = hstates->demod_buffer;
+     
+     for (i=0; i<hstates->fsk->nin; i++) {
+         if (quadrature) {
+@@ -840,7 +852,7 @@
+     }
+ 
+     fsk_demod_core(hstates->fsk, &hstates->rx_bits[rx_bits_len-Nbits], &hstates->soft_bits[rx_bits_len-Nbits], demod_in_comp);
+-    free(demod_in_comp);
++
+     
+     /* UW search to see if we can find the start of a packet in the buffer */
+     
+@@ -1030,3 +1042,13 @@
+     hstates->fsk->est_min = fsk_lower;
+     hstates->fsk->est_max = fsk_upper;    
+ }
++
++/* Zare: reset all streaming state without allocating on the worker. */
++void horus_reset(struct horus *h) {
++    *h->fsk = h->initial_fsk;
++    memset(h->fsk->f_dc, 0, h->fsk->mode*h->fsk->Nmem*sizeof(COMP));
++    memset(h->fsk->Sf, 0, h->fsk->Ndft*sizeof(float));
++    memset(h->rx_bits, 0, h->rx_bits_len);
++    memset(h->soft_bits, 0, h->rx_bits_len*sizeof(float));
++    h->crc_ok = h->total_payload_bits = 0;
++}
+--- a/horus_api.h
++++ b/horus_api.h
+@@ -173,3 +173,5 @@
+ #ifdef __cplusplus
+ }
+ #endif
++
++void horus_reset(struct horus *h);

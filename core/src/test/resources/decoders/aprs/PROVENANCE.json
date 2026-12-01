@@ -1,0 +1,87 @@
+{
+  "oracle": "Dire Wolf 1.7 gen_packets + ax25_pad/fcs_calc",
+  "revision": "de293a1f2526ec6639fe31fa411bd4f2319ecdf4",
+  "kind": "externally synthesized audio, NOT off-air",
+  "runtime_dependencies": [],
+  "fixtures": [
+    {
+      "path": "direwolf-44100.wav",
+      "sha256": "5e960b1a6da71116527690186602baa4ce448676ae47edfa3eb39cb9958feab6",
+      "bytes": 422212,
+      "sample_rate": 44100,
+      "channels": 1,
+      "frames": 211084,
+      "sample_format": "PCM16 LE",
+      "rf_center_hz": null,
+      "origin": "Dire Wolf encoder/reference driver"
+    },
+    {
+      "path": "direwolf-48000.wav",
+      "sha256": "0c082993972e24dbb71f2a9202b8c46f1666be5a3da84bffafbba10c14a37774",
+      "bytes": 459980,
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 229968,
+      "sample_format": "PCM16 LE",
+      "rf_center_hz": null,
+      "origin": "Dire Wolf encoder/reference driver"
+    },
+    {
+      "path": "direwolf-64000.wav",
+      "sha256": "8afd1bb6fd5c72e4b0efafa6108b6957bc32f33195e66d2784bd0134e461d914",
+      "bytes": 613110,
+      "sample_rate": 64000,
+      "channels": 1,
+      "frames": 306533,
+      "sample_format": "PCM16 LE",
+      "rf_center_hz": null,
+      "origin": "Dire Wolf encoder/reference driver"
+    },
+    {
+      "path": "direwolf-tone-offset.wav",
+      "sha256": "c63ea97dae4d2f5519a2082c72503fd25dfe681088340328137b37656345d86a",
+      "bytes": 459980,
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 229968,
+      "sample_format": "PCM16 LE",
+      "rf_center_hz": null,
+      "origin": "Dire Wolf encoder/reference driver",
+      "tone_offset_hz": 25
+    },
+    {
+      "path": "expected-wire.hex",
+      "sha256": "f08c250fefb5a273716e955c014356cf9dddf0c0c2890e806ee427393daa7889",
+      "bytes": 798,
+      "origin": "Dire Wolf encoder/reference driver"
+    },
+    {
+      "path": "nfm-1024000.wav",
+      "sha256": "1071e00a40ae3571cea9abf5fa0daf9f114b37260a8b18586be0af0ff1bf18e3",
+      "bytes": 613110,
+      "sample_rate": 64000,
+      "channels": 1,
+      "frames": 306533,
+      "sample_format": "PCM16 LE",
+      "rf_center_hz": null,
+      "origin": "supplemental native NFM from Dire Wolf 64k audio"
+    },
+    {
+      "path": "nfm-2048000.wav",
+      "sha256": "8141fb17a25ce1b512e806e1654e1ff0e4f1ebefed74ec619f0af1b5295908bb",
+      "bytes": 613110,
+      "sample_rate": 64000,
+      "channels": 1,
+      "frames": 306533,
+      "sample_format": "PCM16 LE",
+      "rf_center_hz": null,
+      "origin": "supplemental native NFM from Dire Wolf 64k audio"
+    },
+    {
+      "path": "packets.txt",
+      "sha256": "e11fba69071e0d6d1fb7a0dc7437d8864fb2f6ffef43dd96167a31ab6a6e431c",
+      "bytes": 364,
+      "origin": "Dire Wolf encoder/reference driver"
+    }
+  ]
+}

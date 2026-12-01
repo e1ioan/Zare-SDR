@@ -1,0 +1,49 @@
+{
+  "astronomy_engine": {
+    "tag": "v2.1.19",
+    "commit": "61dc07020aaa6885d2c7f688a4d82beaf6edb9ef",
+    "source_url": "https://github.com/cosinekitty/astronomy/blob/61dc07020aaa6885d2c7f688a4d82beaf6edb9ef/source/kotlin/src/main/kotlin/io/github/cosinekitty/astronomy/astronomy.kt",
+    "license": "MIT"
+  },
+  "stars": {
+    "commit": "c7f7f883fe678cc7680169a50ccd7dcc49b060ce",
+    "version": "4.1",
+    "url": "https://raw.githubusercontent.com/astronexus/HYG-Database/c7f7f883fe678cc7680169a50ccd7dcc49b060ce/hyg/CURRENT/hygdata_v41.csv",
+    "subset_sha256": "2f22d41ed022a75fb5a18aa3b4b53bd1cb6c0574df5a717460fb8b80c9233e72",
+    "rows": 21
+  },
+  "oracle": {
+    "python": "3.12.14",
+    "astropy": "8.0.2",
+    "pyerfa": "2.0.1.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "astropy-iers-data": "0.2026.11.16.0.37.44",
+    "ephemeris": "builtin",
+    "UT1_minus_UTC_seconds": 0,
+    "pressure_hPa": 0,
+    "rows": 280
+  },
+  "files": [
+    {
+      "path": "core/src/main/kotlin/io/github/cosinekitty/astronomy/AstronomyEngineReference.kt",
+      "bytes": 432884,
+      "sha256": "b698f7564fdbd6db78fa5777778c2538b377c1506470dfaa5669c57399c81c9a"
+    },
+    {
+      "path": "core/src/main/resources/pointing/stars.csv",
+      "bytes": 1194,
+      "sha256": "2f22d41ed022a75fb5a18aa3b4b53bd1cb6c0574df5a717460fb8b80c9233e72"
+    },
+    {
+      "path": "core/src/test/resources/satellite/pointing/sky-astropy.csv",
+      "bytes": 23175,
+      "sha256": "278e6c219a529cd76d7cef386c66e8867db0ba466e70e87d7abc9030a2bd8ecd"
+    },
+    {
+      "path": "licenses/Astronomy-Engine-MIT.txt",
+      "bytes": 1095,
+      "sha256": "690dd98cb13ba4db77c6327deea852a816892bb9debbad5943405c66972f8023"
+    }
+  ]
+}

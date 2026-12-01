@@ -1,6 +1,11 @@
 # Zare Privacy Policy
 
+<!-- component:foxhunt:begin -->
 Effective date: 27 November 2026
+<!-- component:foxhunt:end -->
+<!-- component:foxhunt:else-begin
+Effective date: 22 November 2026
+component:foxhunt:else-end -->
 
 Zare is a free, open-source Android software-defined radio (SDR) application developed by Ioan Ghip. This policy applies to the app with package name `dev.carpathian.sdr`.
 
@@ -27,9 +32,14 @@ Optional online features contact external services as described below. Those ser
 
 Approximate location is optional. Choose Use phone location on a map or Use device location in the satellite observer editor to grant access. Maps with permission show the latest approximate phone position while visible and open centered on it. The app releases map location updates when the map leaves the foreground. Zare keeps the map fix in memory and saves only observer coordinates you explicitly confirm. It computes satellite passes and receive Doppler on the device. Android’s location provider may use network services according to your device settings.
 
-Precise location is optional and is requested only from Radio → Fox hunt, while that screen is open, to record where each direction mark was taken. Approximate, denied or offline location still works: you can place your observation point on the map by hand. Zare never requests background location. Fox-hunt marks (direction, time, frequency, level and the position you allowed or placed) are stored only in app-private storage on the phone. They are not uploaded, logged or included in settings backups; you can delete single marks or clear a hunt in the fox-hunt map.
+Precise location is optional and is requested only from Radio → Fox hunt, while that screen is open, to record where each direction mark was taken. Approximate, denied or offline location still works: you can place your observation point on the map by hand. Zare never requests background location. Fox-hunt marks (direction, time, frequency, level and the position you allowed or placed) are stored only in app-private storage on the phone. They are not uploaded, logged or included in settings backups; you can delete single marks or clear a hunt in the fox-hunt map. <!-- component:foxhunt:line -->
 
+<!-- component:foxhunt:begin -->
 The optional compass uses device orientation sensors locally for the sky view, antenna pointing, fox-hunt direction finding and phone direction on maps. USB permission allows access to the selected SDR. Notification and optional exact-alarm permissions support radio controls and satellite reminders. Foreground-service and wake-lock permissions support ongoing reception and playback. Internet permission supports the online features below. Zare does not request access to your contacts, phone SMS inbox or microphone; decoded DMR messages come from radio reception, not your phone's messages.
+<!-- component:foxhunt:end -->
+<!-- component:foxhunt:else-begin
+The optional compass uses device orientation sensors locally for the sky view, antenna pointing and phone direction on maps. USB permission allows access to the selected SDR. Notification and optional exact-alarm permissions support radio controls and satellite reminders. Foreground-service and wake-lock permissions support ongoing reception and playback. Internet permission supports the online features below. Zare does not request access to your contacts, phone SMS inbox or microphone; decoded DMR messages come from radio reception, not your phone's messages.
+component:foxhunt:else-end -->
 
 ## Network connections and external services
 

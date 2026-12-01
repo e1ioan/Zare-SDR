@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/rs1729/RS",
+  "commit": "89b1ea7f3371d99c630f6734c42014d88e667853",
+  "sha256": "667dd013d8d9e71df2f9f6726a4ff1962147d91af6d612f9d4c21556f79d9d92",
+  "license": "GPL-3.0 test-only",
+  "runtimeDependency": false
+}

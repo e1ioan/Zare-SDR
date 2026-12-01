@@ -1,0 +1,131 @@
+--- a/app/src/main/cpp/wfm.h
++++ b/app/src/main/cpp/wfm.h
+@@ -87,7 +87,8 @@
+         }
+         target=hz; return false;
+     }
+-    void process(const uint8_t* iq,int bytes,std::vector<float>& output) {
++    void process(const uint8_t* iq,int bytes,std::vector<float>& output,std::vector<float>* mpx=nullptr) {
++        if(mpx)mpx->clear();
+         if(bytes<0 || bytes%2)throw std::invalid_argument("CU8 block must contain complete I/Q pairs");
+         output.clear();
+         for(int i=0;i<bytes;i+=2) {
+@@ -111,6 +112,7 @@
+                     fm=std::atan2(delta.imag(),delta.real())*float(256000/(2*PI*75000));
+             }
+             previous=z;havePrevious=true;
++            if(mpx)mpx->push_back(fm); // one actual 256 kHz MPX sample per channel-decimator tick
+             float low;
+             if(!audio.push(fm,low))continue;
+             deemphasis+=deAlpha*(low-deemphasis);
+--- a/app/src/main/cpp/fm_receiver.h
++++ b/app/src/main/cpp/fm_receiver.h
+@@ -33,7 +33,10 @@
+     }
+     bool tune(int offset) {return mode==0?wfm->tune(offset):mode==1?nfm->tune(offset):am->tune(offset);}
+     void discontinuity() {if(mode==0) wfm->discontinuity();else if(mode==1) nfm->discontinuity();else am->discontinuity();}
+-    void process(const uint8_t* iq,int count,std::vector<float>& pcm) {if(mode==0) wfm->process(iq,count,pcm);else if(mode==1) nfm->process(iq,count,pcm);else am->process(iq,count,pcm);}
++    void process(const uint8_t* iq,int count,std::vector<float>& pcm,std::vector<float>* mpx=nullptr) {
++        if(mode==0) wfm->process(iq,count,pcm,mpx);
++        else {if(mpx)mpx->clear();if(mode==1) nfm->process(iq,count,pcm);else am->process(iq,count,pcm);}
++    }
+     void applyPlaybackSquelch(std::vector<float>& pcm) {if(mode==1) nfm->applyPlaybackSquelch(pcm);else if(mode>=2) am->applyPlaybackSquelch(pcm);}
+     float levelDbfs() const {return mode==1?nfm->levelDbfs():mode>=2?am->levelDbfs():-140;}
+     bool squelchOpen() const {return mode==0 || (mode==1?nfm->squelchOpen():am->squelchOpen());}
+--- a/app/src/main/cpp/audio_jni.cpp
++++ b/app/src/main/cpp/audio_jni.cpp
+@@ -16,6 +16,7 @@
+     std::atomic<bool> stopping{false};
+     std::vector<uint8_t> iq=std::vector<uint8_t>(32768);
+     std::vector<float> pcm;
++    std::vector<float> mpx;
+     int outputRate=48000;
+     using Clock=std::chrono::steady_clock;
+     Clock::time_point retryAt{}, recoveryStarted{};
+@@ -96,27 +97,51 @@
+     try {auto result=std::make_unique<AudioEngine>(rate);result->open();return reinterpret_cast<jlong>(result.release());}
+     catch(const std::exception& e) {throwJava(env,e);return 0;}
+ }
+-extern "C" JNIEXPORT jint JNICALL Java_dev_carpathian_sdr_NativeAudio_process(JNIEnv* env,jobject,jlong handle,jbyteArray input,jint count,jfloat gain,jint offsetHz,jfloatArray tap) {
++// Native DSP owner calls exactly once per borrowed IQ block. The optional MPX array
++// receives the ACTUAL phase-dependent 256 kHz output count (not count/4 guesses).
++static jint processImpl(JNIEnv* env,jlong handle,jbyteArray input,jint count,jfloat gain,
++    jint offsetHz,jfloatArray tap,jfloatArray mpxTap,jint* producedMpx) {
++    auto* self=engine(handle);
++    const bool outputReady=self->ensureOutput();
++    if(count<0 || count>32768 || count%2 || env->GetArrayLength(input)<count)
++        throw std::invalid_argument("Invalid CU8 audio block");
++    env->GetByteArrayRegion(input,0,count,reinterpret_cast<jbyte*>(self->iq.data()));
++    if(env->ExceptionCheck())return 0;
++    self->buffer.gain.store(std::clamp(gain,0.f,1.f),std::memory_order_relaxed);
++    if(self->demod.tune(offsetHz))self->buffer.markDiscontinuity();
++    self->demod.process(self->iq.data(),count,self->pcm,mpxTap?&self->mpx:nullptr);
++    if(tap) {
++        if(env->GetArrayLength(tap)<static_cast<jsize>(self->pcm.size()))
++            throw std::invalid_argument("PCM tap buffer too small");
++        if(!self->pcm.empty())env->SetFloatArrayRegion(tap,0,self->pcm.size(),self->pcm.data());
++        if(env->ExceptionCheck())return 0;
++    }
++    if(mpxTap) {
++        if(env->GetArrayLength(mpxTap)<static_cast<jsize>(self->mpx.size()))
++            throw std::invalid_argument("MPX tap buffer too small");
++        if(!self->mpx.empty())env->SetFloatArrayRegion(mpxTap,0,self->mpx.size(),self->mpx.data());
++        if(env->ExceptionCheck())return 0;
++        *producedMpx=static_cast<jint>(self->mpx.size());
++    }
++    self->demod.applyPlaybackSquelch(self->pcm);
++    if(outputReady)self->buffer.push(self->pcm.data(),self->pcm.size());
++    return static_cast<jint>(self->pcm.size());
++}
++extern "C" JNIEXPORT jint JNICALL Java_dev_carpathian_sdr_NativeAudio_process(
++    JNIEnv* env,jobject,jlong handle,jbyteArray input,jint count,jfloat gain,jint offsetHz,jfloatArray tap) {
++    try {jint mpx=0;return processImpl(env,handle,input,count,gain,offsetHz,tap,nullptr,&mpx);}
++    catch(const std::exception& e){throwJava(env,e);return 0;}
++}
++// Packed return: high 32 bits = genuine MPX frames, low 32 bits = PCM frames.
++// Existing process ABI remains unchanged; Kotlin integration opts in explicitly.
++extern "C" JNIEXPORT jlong JNICALL Java_dev_carpathian_sdr_NativeAudio_processMpx(
++    JNIEnv* env,jobject,jlong handle,jbyteArray input,jint count,jfloat gain,jint offsetHz,
++    jfloatArray tap,jfloatArray mpxTap) {
+     try {
+-        auto* self=engine(handle);
+-        const bool outputReady=self->ensureOutput();
+-        if(count<0 || count>32768 || count%2 || env->GetArrayLength(input)<count)throw std::invalid_argument("Invalid CU8 audio block");
+-        env->GetByteArrayRegion(input,0,count,reinterpret_cast<jbyte*>(self->iq.data()));
+-        if(env->ExceptionCheck())return 0;
+-        self->buffer.gain.store(std::clamp(gain,0.f,1.f),std::memory_order_relaxed);
+-        // Large channel jumps snap the NCO: dip the audio around the jump.
+-        if(self->demod.tune(offsetHz))self->buffer.markDiscontinuity();
+-        self->demod.process(self->iq.data(),count,self->pcm);
+-        // Borrowed fixed-clock PCM; copying stays on DSP worker, never the AAudio callback.
+-        if(tap) {
+-            if(env->GetArrayLength(tap)<static_cast<jsize>(self->pcm.size()))throw std::invalid_argument("PCM tap buffer too small");
+-            if(!self->pcm.empty()) env->SetFloatArrayRegion(tap,0,self->pcm.size(),self->pcm.data());
+-            if(env->ExceptionCheck())return 0;
+-        }
+-        self->demod.applyPlaybackSquelch(self->pcm);
+-        if(outputReady) self->buffer.push(self->pcm.data(),self->pcm.size());
+-        return static_cast<jint>(self->pcm.size());
+-    } catch(const std::exception& e){throwJava(env,e);return 0;}
++        jint mpx=0;
++        const jint pcm=processImpl(env,handle,input,count,gain,offsetHz,tap,mpxTap,&mpx);
++        return (static_cast<jlong>(mpx)<<32) | static_cast<uint32_t>(pcm);
++    } catch(const std::exception& e) {throwJava(env,e);return 0;}
+ }
+ extern "C" JNIEXPORT void JNICALL Java_dev_carpathian_sdr_NativeAudio_configure(JNIEnv* env,jobject,jlong handle,jint mode,jint bandwidth,jfloat squelch,jboolean agc) {
+     try {auto* self=engine(handle);if(self->demod.configure(mode,bandwidth,squelch,agc)) self->buffer.markDiscontinuity();}
+--- a/app/src/main/java/dev/carpathian/sdr/NativeAudio.kt
++++ b/app/src/main/java/dev/carpathian/sdr/NativeAudio.kt
+@@ -8,6 +8,12 @@
+     external fun configure(handle: Long, mode: Int, bandwidthHz: Int, squelchDbfs: Float, agc: Boolean)
+     /** Optional borrowed fixed-64 kHz PCM tap before playback squelch/gain/resampling; returns count. */
+     external fun process(handle: Long, iq: ByteArray, count: Int, gain: Float, offsetHz: Int, tap: FloatArray?): Int
++    /** New optional native WFM tap: high 32 bits MPX frames at 256 kHz,
++     * low 32 bits mono PCM frames at 64 kHz. Actual output counts, not estimated.
++     * MPX must be forwarded only from the DSP worker to the bounded RDS worker.
++     */
++    external fun processMpx(handle: Long, iq: ByteArray, count: Int, gain: Float,
++                            offsetHz: Int, tap: FloatArray?, mpxTap: FloatArray): Long
+     /** Marks a hardware retune in stream order: fade out, silent gap, filters restart. */
+     external fun discontinuity(handle: Long)
+     /** [queuedPcm, starvation, droppedPcm, ppm, outputHz, xruns, discontinuities, silentGaps, channelTenthsDbfs, squelchOpen] */

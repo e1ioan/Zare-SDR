@@ -1,0 +1,121 @@
+--- a/src/librtlsdr.c
++++ b/src/librtlsdr.c
+@@ -1,3 +1,4 @@
++/* Zare Android adaptation, 2026-11-03. Authorized fd opening, no Android port reset and bounded synchronous reads. See native/rtl-android-fd.patch. */
+ /*
+  * rtl-sdr, turns your Realtek RTL2832 based DVB dongle into a SDR receiver
+  * Copyright (C) 2012-2014 by Steve Markgraf <steve@steve-m.de>
+@@ -119,6 +120,7 @@
+ 	int dev_lost;
+ 	int driver_active;
+ 	unsigned int xfer_errors;
++	unsigned int android_transfer_errors; /* cumulative, excludes cancelled transfers */
+ 	char manufact[256];
+ 	char product[256];
+ };
+@@ -1442,7 +1444,7 @@
+ }
+ 
+ 
+-int rtlsdr_open(rtlsdr_dev_t **out_dev, uint32_t index)
++static int open_device(rtlsdr_dev_t **out_dev, uint32_t index, int fd)
+ {
+ 	int r;
+ 	int i;
+@@ -1461,7 +1463,8 @@
+ 	memset(dev, 0, sizeof(rtlsdr_dev_t));
+ 	memcpy(dev->fir, fir_default, sizeof(fir_default));
+ 
+-	r = libusb_init(&dev->ctx);
++	struct libusb_init_option option = { .option = LIBUSB_OPTION_NO_DEVICE_DISCOVERY };
++	r = fd < 0 ? libusb_init(&dev->ctx) : libusb_init_context(&dev->ctx, &option, 1);
+ 	if(r < 0){
+ 		free(dev);
+ 		return -1;
+@@ -1469,6 +1472,18 @@
+ 
+ 	dev->dev_lost = 1;
+ 
++	/* Android supplies an already-authorized fd. Its owner keeps it open
++	 * until rtlsdr_close returns. No enumeration or device reopening. */
++	if (fd >= 0) {
++		r = libusb_wrap_sys_device(dev->ctx, fd, &dev->devh);
++		if (r < 0) goto err;
++		r = libusb_get_device_descriptor(libusb_get_device(dev->devh), &dd);
++		if (r < 0) goto err;
++		if (!find_known_device(dd.idVendor, dd.idProduct)) {
++			r = LIBUSB_ERROR_NO_DEVICE;
++			goto err;
++		}
++	} else {
+ 	cnt = libusb_get_device_list(dev->ctx, &list);
+ 
+ 	for (i = 0; i < cnt; i++) {
+@@ -1503,6 +1518,8 @@
+ 
+ 	libusb_free_device_list(list, 1);
+ 
++	}
++
+ 	if (libusb_kernel_driver_active(dev->devh, 0) == 1) {
+ 		dev->driver_active = 1;
+ 
+@@ -1531,8 +1548,15 @@
+ 
+ 	dev->rtl_xtal = DEF_RTL_XTAL_FREQ;
+ 
+-	/* perform a dummy write, if it fails, reset the device */
+-	if (rtlsdr_write_reg(dev, USBB, USB_SYSCTL, 0x09, 1) < 0) {
++	/* Android owns the authorized connection. A port reset can re-enumerate
++	 * the device and invalidate that fd. Fail cleanly; a new Start obtains
++	 * a fresh connection instead of continuing initialization on a stale fd. */
++	r = rtlsdr_write_reg(dev, USBB, USB_SYSCTL, 0x09, 1);
++	if (r < 0) {
++		if (fd >= 0) {
++			fprintf(stderr, "Android initial USB control write failed: %d (no port reset)\n", r);
++			goto err;
++		}
+ 		fprintf(stderr, "Resetting device...\n");
+ 		libusb_reset_device(dev->devh);
+ 	}
+@@ -1656,6 +1680,23 @@
+ 	return r;
+ }
+ 
++int rtlsdr_open(rtlsdr_dev_t **out_dev, uint32_t index)
++{
++	return open_device(out_dev, index, -1);
++}
++
++unsigned int rtlsdr_android_transfer_errors(rtlsdr_dev_t *dev)
++{
++    return __atomic_load_n(&dev->android_transfer_errors, __ATOMIC_RELAXED);
++}
++
++int rtlsdr_open_android_fd(rtlsdr_dev_t **out_dev, int fd)
++{
++	if (!out_dev || fd < 0) return -EINVAL;
++	*out_dev = NULL;
++	return open_device(out_dev, 0, fd);
++}
++
+ int rtlsdr_close(rtlsdr_dev_t *dev)
+ {
+ 	if (!dev)
+@@ -1710,7 +1751,7 @@
+ 	if (!dev)
+ 		return -1;
+ 
+-	return libusb_bulk_transfer(dev->devh, 0x81, buf, len, n_read, BULK_TIMEOUT);
++	return libusb_bulk_transfer(dev->devh, 0x81, buf, len, n_read, 250);
+ }
+ 
+ static void LIBUSB_CALL _libusb_callback(struct libusb_transfer *xfer)
+@@ -1724,6 +1765,7 @@
+ 		libusb_submit_transfer(xfer); /* resubmit transfer */
+ 		dev->xfer_errors = 0;
+ 	} else if (LIBUSB_TRANSFER_CANCELLED != xfer->status) {
++		__atomic_fetch_add(&dev->android_transfer_errors, 1, __ATOMIC_RELAXED);
+ #ifndef _WIN32
+ 		if (LIBUSB_TRANSFER_ERROR == xfer->status)
+ 			dev->xfer_errors++;

@@ -1,0 +1,1 @@
+{ global: Java_dev_carpathian_sdr_M17Speech_*; m17_speech_*; Java_dev_carpathian_sdr_M17CryptoNative_*; m17_open_payload; local: *; };

@@ -1,0 +1,4 @@
+# Host-only; no Python dependency is linked into Android.
+numpy==2.3.5
+scipy==1.17.0
+Pillow==13.0.0

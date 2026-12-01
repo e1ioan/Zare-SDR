@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "generator": "tools/ais/make_recovery_fixtures.py",
+  "sampleRate": 1024000,
+  "seed": 64110,
+  "lastBurstEndComplex": 322240,
+  "grAisArchiveSha256": "2c00844f492b8abb371853ba8a67e18c8493907d8363febe51dd9869fda23164",
+  "files": {
+    "bad-crc.cu8": "0261b3d395c2ad3c53eb76a38d38b125d1f87e370df3b11e5476d378e4f30bf5",
+    "weak-offset.cu8": "60a9d053c1c583b9fe878cb166f333f8151fac6c68843ef54348d2e90ad210d9"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "fixture": "synthetic stereo stress; NOT over-the-air or independent receiver reference",
+  "sample_rate": 256000,
+  "rds_level": 0.015,
+  "stereo_level": 0.55,
+  "awgn_std": 0.008,
+  "ppm": 200.0,
+  "carrier_offset": 75.0,
+  "rds_shape": true,
+  "rds_carrier_hz": 57075.0,
+  "upper_stereo_sideband_hz": 52500,
+  "station_pi_hex": "D3C2",
+  "station_ps": "TEST FM",
+  "station_radiotext": "HELLO FROM ZARE RDS",
+  "station_pty": 10,
+  "station_tp": true,
+  "station_ta": false,
+  "generator": "tools/rds/generate_stereo_stress.py"
+}

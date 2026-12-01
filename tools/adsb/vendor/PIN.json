@@ -1,0 +1,7 @@
+{
+  "project": "https://github.com/antirez/dump1090",
+  "commit": "efe64db3c6ba1520291331628a33c1e208e851a6",
+  "archiveSha256": "ddbab83333226cbfcae5bd5124a41e64557a7c453929a3ae9d0519f48af4adfe",
+  "license": "BSD-3-Clause",
+  "use": "test-only independent oracle; no upstream runtime code adopted"
+}

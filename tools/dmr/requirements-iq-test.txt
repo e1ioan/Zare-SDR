@@ -1,0 +1,3 @@
+# Test-only synthetic IQ generation; not an Android/runtime dependency.
+# NumPy 2.3.5 requires Python >=3.11.
+numpy==2.3.5

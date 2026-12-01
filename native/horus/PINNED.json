@@ -1,0 +1,129 @@
+{
+  "url": "https://github.com/projecthorus/horusdemodlib",
+  "commit": "679f6057576e5d18baaea46aa22854d47c7002dc",
+  "tag": "v0.4.0",
+  "archive": "tools/balloon/horus-upstream-679f6057.tar.gz",
+  "archive_sha256": "7d3fa7cf54dc07eab405889ee41080f6c346d4d4e78c9ffdd803586088b453fc",
+  "files": [
+    {
+      "file": "COPYING.LESSER",
+      "upstream_sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331",
+      "local_sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331"
+    },
+    {
+      "file": "H_128_384_23.h",
+      "upstream_sha256": "b28f14dd2b7985f82ed351099e30d7ef5b2ed848ba7964e71e1a550f05b3c3e6",
+      "local_sha256": "b28f14dd2b7985f82ed351099e30d7ef5b2ed848ba7964e71e1a550f05b3c3e6"
+    },
+    {
+      "file": "H_256_768_22.h",
+      "upstream_sha256": "020f1d92d5e10fab8de02d788a20a964e6c8e1879c290f9578937d5e0cdbea64",
+      "local_sha256": "020f1d92d5e10fab8de02d788a20a964e6c8e1879c290f9578937d5e0cdbea64"
+    },
+    {
+      "file": "_kiss_fft_guts.h",
+      "upstream_sha256": "13db487030e6c643c3f62bfff1cef9b62f7c2af91b5b2484507079e428fe604e",
+      "local_sha256": "13db487030e6c643c3f62bfff1cef9b62f7c2af91b5b2484507079e428fe604e"
+    },
+    {
+      "file": "codec2_fdmdv.h",
+      "upstream_sha256": "7d9293d202db3b85acff40f8d63de96075741366e3b938527513a79a28d70641",
+      "local_sha256": "7d9293d202db3b85acff40f8d63de96075741366e3b938527513a79a28d70641"
+    },
+    {
+      "file": "comp.h",
+      "upstream_sha256": "72165b1e50364f6b8cd27251f9262ca90d66dbf52d559cdd56065d5bdfd6827f",
+      "local_sha256": "72165b1e50364f6b8cd27251f9262ca90d66dbf52d559cdd56065d5bdfd6827f"
+    },
+    {
+      "file": "comp_prim.h",
+      "upstream_sha256": "55b9fbd0b39979a667781bfcbe8458162c6733c10070c99108ce4e0692d9d85c",
+      "local_sha256": "55b9fbd0b39979a667781bfcbe8458162c6733c10070c99108ce4e0692d9d85c"
+    },
+    {
+      "file": "debug_alloc.h",
+      "upstream_sha256": "b7d20a4f6d35eae4a7d229c200a0c8b968e989bf70e15c7a3d1615204a953e44",
+      "local_sha256": "b7d20a4f6d35eae4a7d229c200a0c8b968e989bf70e15c7a3d1615204a953e44"
+    },
+    {
+      "file": "fsk.c",
+      "upstream_sha256": "871e60c0e4f4bea257f7bb83aa386fee1110ef278c515946226f756aae22dd65",
+      "local_sha256": "f4cc2b14d18bcd8b9b02e9825375c30dffe8768b324d9f33c859787fae698f99"
+    },
+    {
+      "file": "fsk.h",
+      "upstream_sha256": "3ac8ef93ba60aa6fa7794fb7ce40f906330f655b02a3e64990e7b9a2345b450b",
+      "local_sha256": "3ac8ef93ba60aa6fa7794fb7ce40f906330f655b02a3e64990e7b9a2345b450b"
+    },
+    {
+      "file": "golay23.c",
+      "upstream_sha256": "3cb16be1f8996551b18e5806facabc8d6d81e6572cce83b7cf00c6e1a09a91c7",
+      "local_sha256": "3cb16be1f8996551b18e5806facabc8d6d81e6572cce83b7cf00c6e1a09a91c7"
+    },
+    {
+      "file": "golay23.h",
+      "upstream_sha256": "a063824b3a0e33757ab725a97da3ac02776c77feec31369c8e48f7263c1c92f4",
+      "local_sha256": "a063824b3a0e33757ab725a97da3ac02776c77feec31369c8e48f7263c1c92f4"
+    },
+    {
+      "file": "golaydectable.h",
+      "upstream_sha256": "662827224ae6a78cbce4f009793560114c7b67240b5171ccd3c23b85559a9f7b",
+      "local_sha256": "662827224ae6a78cbce4f009793560114c7b67240b5171ccd3c23b85559a9f7b"
+    },
+    {
+      "file": "golayenctable.h",
+      "upstream_sha256": "88608b02e654e2e26e5cda92c96870bf8b191f0092d60f02269d3921b46d9302",
+      "local_sha256": "88608b02e654e2e26e5cda92c96870bf8b191f0092d60f02269d3921b46d9302"
+    },
+    {
+      "file": "horus_api.c",
+      "upstream_sha256": "2c55226e1e0ed5db7b4b40926c4dd11d78041547eb5824c0e95e6fe776cbe234",
+      "local_sha256": "c64118c51b544c07fccb4d8e437d3104e50e0c807572cfedf0f09f9a941f8ed0"
+    },
+    {
+      "file": "horus_api.h",
+      "upstream_sha256": "555b95270cae13080363bd2037ac9f2568e5c586752cf1a00518d8e73d78d670",
+      "local_sha256": "d46e8744555fdc662ee2810861b1bc23a09823fc97ba8f53cf7da01913e9c80d"
+    },
+    {
+      "file": "horus_l2.c",
+      "upstream_sha256": "1132d72b876f8d19b85653522796a161f940ed01677df525e60f813899883b1a",
+      "local_sha256": "1132d72b876f8d19b85653522796a161f940ed01677df525e60f813899883b1a"
+    },
+    {
+      "file": "horus_l2.h",
+      "upstream_sha256": "ba31035c84c4465e9fa2c9c33ee022843bd2e07c29d5d9c51b87d45ec258033c",
+      "local_sha256": "ba31035c84c4465e9fa2c9c33ee022843bd2e07c29d5d9c51b87d45ec258033c"
+    },
+    {
+      "file": "kiss_fft.c",
+      "upstream_sha256": "e08fcffc6e50fba66b69465009b7417b7d54a0bcd9ab81be8465e5e26c80ca9f",
+      "local_sha256": "e08fcffc6e50fba66b69465009b7417b7d54a0bcd9ab81be8465e5e26c80ca9f"
+    },
+    {
+      "file": "kiss_fft.h",
+      "upstream_sha256": "befe8fb3cb7e0bf963c6bf692e9ab7de656039ed88da05e075604e2d31323e2e",
+      "local_sha256": "befe8fb3cb7e0bf963c6bf692e9ab7de656039ed88da05e075604e2d31323e2e"
+    },
+    {
+      "file": "kiss_fftr.h",
+      "upstream_sha256": "7e0b08c9e3238e06f63328973ebe0f1c2b620a77e8ef2a7e6ee9ba902e0bfa6e",
+      "local_sha256": "7e0b08c9e3238e06f63328973ebe0f1c2b620a77e8ef2a7e6ee9ba902e0bfa6e"
+    },
+    {
+      "file": "modem_probe.h",
+      "upstream_sha256": "4947210b22b948f6a2f1935ba253c2b1c483041a5f8e0118f02e9a6d97afec93",
+      "local_sha256": "4947210b22b948f6a2f1935ba253c2b1c483041a5f8e0118f02e9a6d97afec93"
+    },
+    {
+      "file": "modem_stats.h",
+      "upstream_sha256": "e568674292dbb6c277230b7fe6c4db8f0ad538939c9b840a638dd7c889eac314",
+      "local_sha256": "e568674292dbb6c277230b7fe6c4db8f0ad538939c9b840a638dd7c889eac314"
+    },
+    {
+      "file": "mpdecode_core.h",
+      "upstream_sha256": "f81a16da8adff70abb8eb7562926703035acbd8ab630d89c09bfa9810f18a410",
+      "local_sha256": "f81a16da8adff70abb8eb7562926703035acbd8ab630d89c09bfa9810f18a410"
+    }
+  ]
+}

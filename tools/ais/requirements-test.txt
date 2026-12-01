@@ -1,0 +1,6 @@
+# Test-only; no Python dependency enters Android runtime.
+pyais==2.13.3
+attrs==26.1.0
+bitarray==3.12.3
+numpy==2.3.5
+scipy==1.17.0

@@ -1,0 +1,16 @@
+gradle.projectsEvaluated {
+    def app = gradle.rootProject.project(':app')
+    app.tasks.register('publicationInventory') {
+        doLast {
+            def cfg = app.configurations.getByName('releaseRuntimeClasspath')
+            def rows = cfg.resolvedConfiguration.resolvedArtifacts.collect { a ->
+                def id = a.moduleVersion.id
+                [group:id.group, name:id.name, version:id.version, file:a.file.absolutePath]
+            }.sort { a,b -> "${a.group}:${a.name}:${a.version}" <=> "${b.group}:${b.name}:${b.version}" }
+            def out = new File(gradle.rootProject.projectDir, 'build/publication-artifacts.json')
+            out.parentFile.mkdirs()
+            out.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(rows))
+            println("Publication inventory: ${rows.size()} resolved artifacts")
+        }
+    }
+}

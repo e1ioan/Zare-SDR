@@ -1,0 +1,108 @@
+{
+  "url": "https://github.com/projecthorus/wenet",
+  "commit": "bb97d2c0adc8ad3af5dc53babb4b9408ac3c1ce3",
+  "archive": "tools/balloon/wenet-upstream-bb97d2c0.tar.gz",
+  "archive_sha256": "fc5f08750134837fb7df9522b45f9db56a5dd57b16e07b68d9d47d2d33ab330e",
+  "files": [
+    {
+      "file": "COPYING",
+      "upstream_sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b",
+      "local_sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b"
+    },
+    {
+      "file": "COPYING.LESSER",
+      "upstream_sha256": "5df07007198989c622f5d41de8d703e7bef3d0e79d62e24332ee739a452af62a",
+      "local_sha256": "5df07007198989c622f5d41de8d703e7bef3d0e79d62e24332ee739a452af62a"
+    },
+    {
+      "file": "H2064_516_sparse.h",
+      "upstream_sha256": "d606fc4f57475b6102bda2653e03f09ffc19da962c6b272d7a347efb3c77d9e2",
+      "local_sha256": "01138fb48d3401f64fc85241fe380e704a0f10beee398ae3b2b31dfe72df490a"
+    },
+    {
+      "file": "_kiss_fft_guts.h",
+      "upstream_sha256": "13db487030e6c643c3f62bfff1cef9b62f7c2af91b5b2484507079e428fe604e",
+      "local_sha256": "13db487030e6c643c3f62bfff1cef9b62f7c2af91b5b2484507079e428fe604e"
+    },
+    {
+      "file": "codec2_fdmdv.h",
+      "upstream_sha256": "eca7ae860921bc6dfe50da4c1c65aaaf1eaa95ff79916ac5ea3a71076fd1149d",
+      "local_sha256": "eca7ae860921bc6dfe50da4c1c65aaaf1eaa95ff79916ac5ea3a71076fd1149d"
+    },
+    {
+      "file": "comp.h",
+      "upstream_sha256": "72165b1e50364f6b8cd27251f9262ca90d66dbf52d559cdd56065d5bdfd6827f",
+      "local_sha256": "72165b1e50364f6b8cd27251f9262ca90d66dbf52d559cdd56065d5bdfd6827f"
+    },
+    {
+      "file": "comp_prim.h",
+      "upstream_sha256": "833b46072b573f1e6e74858503bda475ca97d8369f99fc06386bd014ca2ed5d2",
+      "local_sha256": "833b46072b573f1e6e74858503bda475ca97d8369f99fc06386bd014ca2ed5d2"
+    },
+    {
+      "file": "debug_alloc.h",
+      "upstream_sha256": "4c223bd48f5915875a002a3e42a1cec21ea156fc603abc966b5ece80153f8663",
+      "local_sha256": "4c223bd48f5915875a002a3e42a1cec21ea156fc603abc966b5ece80153f8663"
+    },
+    {
+      "file": "fsk.c",
+      "upstream_sha256": "f559418faa0a5f48f218b2c4e95ec46c54aa9e0106cd2b5d1d52f345105e96c0",
+      "local_sha256": "cf0dc72fff2a914eb974537307f58cdc392c2221b53a5fb02e3defb381be236b"
+    },
+    {
+      "file": "fsk.h",
+      "upstream_sha256": "385eb014cd2c778a66b8bc157a869eae542f5adde4df64c5ce6ccaee18677d19",
+      "local_sha256": "385eb014cd2c778a66b8bc157a869eae542f5adde4df64c5ce6ccaee18677d19"
+    },
+    {
+      "file": "kiss_fft.c",
+      "upstream_sha256": "e08fcffc6e50fba66b69465009b7417b7d54a0bcd9ab81be8465e5e26c80ca9f",
+      "local_sha256": "e08fcffc6e50fba66b69465009b7417b7d54a0bcd9ab81be8465e5e26c80ca9f"
+    },
+    {
+      "file": "kiss_fft.h",
+      "upstream_sha256": "befe8fb3cb7e0bf963c6bf692e9ab7de656039ed88da05e075604e2d31323e2e",
+      "local_sha256": "befe8fb3cb7e0bf963c6bf692e9ab7de656039ed88da05e075604e2d31323e2e"
+    },
+    {
+      "file": "kiss_fftr.h",
+      "upstream_sha256": "7e0b08c9e3238e06f63328973ebe0f1c2b620a77e8ef2a7e6ee9ba902e0bfa6e",
+      "local_sha256": "7e0b08c9e3238e06f63328973ebe0f1c2b620a77e8ef2a7e6ee9ba902e0bfa6e"
+    },
+    {
+      "file": "modem_probe.h",
+      "upstream_sha256": "8529333746917311060f43b91caa937d5ad7171055fbf569a3bbbc9ee545fc77",
+      "local_sha256": "8529333746917311060f43b91caa937d5ad7171055fbf569a3bbbc9ee545fc77"
+    },
+    {
+      "file": "modem_stats.h",
+      "upstream_sha256": "8c4419ed83fc01b431c21560f36c08a1005ab54d893fab64df6f916d4d9a9ee8",
+      "local_sha256": "8c4419ed83fc01b431c21560f36c08a1005ab54d893fab64df6f916d4d9a9ee8"
+    },
+    {
+      "file": "mpdecode_core.c",
+      "upstream_sha256": "9f274e3e1217f5547f8fcdf473e3239c70ecdba9a218709e32008cf33aee0e3d",
+      "local_sha256": "b96a83fc2c3ce6838310d756a52f482ec6cb6673348c7224093b6c1a6d6ebedf"
+    },
+    {
+      "file": "mpdecode_core.h",
+      "upstream_sha256": "9c53e68a49974e2ed1e1ba0ce059e721167fe30fa6199a28d54d2bff1b740882",
+      "local_sha256": "50f380f89e0ace46ddc72e2a682425a8cf2ae4b970c096156bc6457ef0ad62c6"
+    },
+    {
+      "file": "phi0.c",
+      "upstream_sha256": "0760edd7a8847a0b6f804f3bc122af7215a65bdb5a4298fe234170385b7c63bb",
+      "local_sha256": "0760edd7a8847a0b6f804f3bc122af7215a65bdb5a4298fe234170385b7c63bb"
+    },
+    {
+      "file": "phi0.h",
+      "upstream_sha256": "6b03e671f2927036fe89945aba1f76e44428292765211a7aa3fbb0f2f0a6e113",
+      "local_sha256": "6b03e671f2927036fe89945aba1f76e44428292765211a7aa3fbb0f2f0a6e113"
+    },
+    {
+      "file": "wenet_scramble.h",
+      "upstream_sha256": "0fba79778f41137a00fb766daa8206872a184b30d8a18a998800b3641dec6cdb",
+      "local_sha256": "0a22f60452938598f48e825215f10e00044455a9f247d0408d4be3bc021ffe51"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "kind": "synthetic, NOT off-air",
+  "pyais": "2.13.3",
+  "gr_ais_commit": "6e90aea2e4773be525b9d2e6b33260a95bd51bc9",
+  "ais_catcher_commit": "42e3c297bc57e5487876331f2a5117650b511e26",
+  "files": [
+    {
+      "path": "dual-1024000.cu8",
+      "sha256": "6b2af94cb654ede04e9215d7c38b4cbbb6355496b452308682ce599bc07dd7e8",
+      "bytes": 2560000,
+      "sample_format": "CU8 interleaved I,Q",
+      "sample_rate": 1024000,
+      "hardware_center_hz": 162000000,
+      "sample_zero_utc_millis": null
+    },
+    {
+      "path": "dual-1024000.oracle.jsonl",
+      "sha256": "8c67e46619392a381c89eb92401e69a713014b82328566caba22920c64d6ded2",
+      "bytes": 9049
+    },
+    {
+      "path": "dual-2048000.cu8",
+      "sha256": "c12c50df320fb7d798352b4214598fa9fa719b1720a0a5bc4d323598bcfa40eb",
+      "bytes": 5120000,
+      "sample_format": "CU8 interleaved I,Q",
+      "sample_rate": 2048000,
+      "hardware_center_hz": 162000000,
+      "sample_zero_utc_millis": null
+    },
+    {
+      "path": "dual-2048000.oracle.jsonl",
+      "sha256": "5446ca64495e57b5d452247624cccb4d863c36bb3c765a0af0bc7a7f1ddc5742",
+      "bytes": 9050
+    },
+    {
+      "path": "expected-nmea.tsv",
+      "sha256": "6ad69d66c26a984b7b5e607f24e5ac2a152e634c569aeffbf65b6424b1976702",
+      "bytes": 2058
+    },
+    {
+      "path": "expected-wire.tsv",
+      "sha256": "4cababeef99c1d16709e7a6f037e271a21b38e1e7ebada3c0740741c26bcdc57",
+      "bytes": 1042
+    },
+    {
+      "path": "impaired-1024000.cu8",
+      "sha256": "00e8b3e6489db45f47843a8b37c36e917285d4f1e3e16cc04af8c45f4b23ce54",
+      "bytes": 2560000,
+      "sample_format": "CU8 interleaved I,Q",
+      "sample_rate": 1024000,
+      "hardware_center_hz": 162000000,
+      "sample_zero_utc_millis": null
+    },
+    {
+      "path": "impaired-1024000.oracle.jsonl",
+      "sha256": "13fe44030ce4ad1b279c2310e6b47e2e21b94b9e676f7a80587079ff3531b6df",
+      "bytes": 9193
+    },
+    {
+      "path": "messages.json",
+      "sha256": "5a8609ccb236018c020717a32a0b9954a187e07e1600991fd8ea1a3106fe80a2",
+      "bytes": 11027
+    },
+    {
+      "path": "only-A-1024000.cu8",
+      "sha256": "6806141377f27234118bb2c8c51c11056b554b99942e8b4d351dd2a5aa849870",
+      "bytes": 2560000,
+      "sample_format": "CU8 interleaved I,Q",
+      "sample_rate": 1024000,
+      "hardware_center_hz": 162000000,
+      "sample_zero_utc_millis": null
+    },
+    {
+      "path": "only-A-1024000.oracle.jsonl",
+      "sha256": "6815c4629282067241bd80b542702960d2bd6682df9ce8814b7c9ce847e2793d",
+      "bytes": 4521
+    },
+    {
+      "path": "only-B-1024000.cu8",
+      "sha256": "af586148aaf28860e6a1fd7e1e92eab9368b49495af480279c9b16ff7086a85f",
+      "bytes": 2560000,
+      "sample_format": "CU8 interleaved I,Q",
+      "sample_rate": 1024000,
+      "hardware_center_hz": 162000000,
+      "sample_zero_utc_millis": null
+    },
+    {
+      "path": "only-B-1024000.oracle.jsonl",
+      "sha256": "0adab01ec4237582b3d07ed3fd65f004869c35899a38a19729bd0539857eb752",
+      "bytes": 4530
+    },
+    {
+      "path": "parser-vectors.json",
+      "sha256": "6f45850b22460c43d732506ebb601c787e687ae3ed43903d03deead6ee677db3",
+      "bytes": 1212
+    },
+    {
+      "path": "parser-vectors.tsv",
+      "sha256": "48b33843bb892fa5ce46c29b9d7ffd0b163b9416f1154129b5b258c3b861c16c",
+      "bytes": 475
+    },
+    {
+      "path": "published-reference.hex",
+      "sha256": "3e7b0f60f121f3d88088048a017132da02321e1b055083b4a7d23c009ffcdf2f",
+      "bytes": 47
+    }
+  ]
+}

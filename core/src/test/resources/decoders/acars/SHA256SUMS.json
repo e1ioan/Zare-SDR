@@ -1,0 +1,5 @@
+{
+  "tools/acars/vendor/acarsdec-a417fa27.zip": "057da4c6be0b226e384bb3d5f4aee3d298d0448b8b02f6a9d50a906596b093e8",
+  "core/src/test/resources/decoders/acars/acarsdec-test.wav": "4ea48bb633fd26f4eff47c618cb2bdff6b2336dfd3f19a23722454ecd0531519",
+  "core/src/test/resources/decoders/acars/oracle-expected.txt": "2138b9665b693307e5f3ba6e1c84407929a06ee00a67b9b76e0cb7e5c80f1a48"
+}

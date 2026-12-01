@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.22)
+if(NOT TARGET zare_ambe_half_rate)
+    add_library(zare_ambe_half_rate STATIC ambe_half_rate.cpp)
+    target_include_directories(zare_ambe_half_rate PUBLIC ${CMAKE_CURRENT_LIST_DIR})
+    target_compile_features(zare_ambe_half_rate PUBLIC cxx_std_17)
+    set_target_properties(zare_ambe_half_rate PROPERTIES POSITION_INDEPENDENT_CODE ON)
+endif()

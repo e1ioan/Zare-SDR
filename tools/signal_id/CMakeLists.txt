@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(signal_id_host LANGUAGES C CXX)
+set(native "${CMAKE_CURRENT_LIST_DIR}/../../native")
+add_subdirectory("${native}/wenet" wenet)
+add_subdirectory("${native}/horus" horus)
+add_library(signal_id_ssdv STATIC "${native}/ssdv/vendor/ssdv.c" "${native}/ssdv/vendor/rs8.c")
+set_target_properties(signal_id_ssdv PROPERTIES POSITION_INDEPENDENT_CODE ON)

@@ -1,0 +1,45 @@
+{
+  "provenance": "PiFmRds upstream encoder; synthetic, not off-air",
+  "revision": "777f8e52648b88156483d067e24e0b8682abe8c1",
+  "license": "GPL-3.0-or-later (test-only vendor and driver)",
+  "pi": "D3C2",
+  "ps": "PIFM RDS",
+  "rt": "INDEPENDENT RDS",
+  "pty": 0,
+  "tp": true,
+  "ta": true,
+  "b_vector_ps": "PIFM RDS",
+  "b_vector_rt": "OK",
+  "fixtures": [
+    {
+      "file": "pifmrds_171000_clean.wav",
+      "rate": 171000,
+      "samples": 1710000,
+      "rds_multiplier": 0.25,
+      "sample_clock_ppm": 0,
+      "awgn_std": 0,
+      "rng_seed": null,
+      "sha256": "58462f8dfd03ac1517cc730a510b2dff324d654142fb5722662043b357ccff9b"
+    },
+    {
+      "file": "pifmrds_256000_clean.wav",
+      "rate": 256000,
+      "samples": 2560000,
+      "rds_multiplier": 0.25,
+      "sample_clock_ppm": 0,
+      "awgn_std": 0,
+      "rng_seed": null,
+      "sha256": "5cb531b8384855be060a897fcb747fc360074266e6f916b447bee6893f381798"
+    },
+    {
+      "file": "pifmrds_256000_noisy.wav",
+      "rate": 256000,
+      "samples": 2559490,
+      "rds_multiplier": 0.06,
+      "sample_clock_ppm": 200,
+      "awgn_std": 0.004,
+      "rng_seed": 6206,
+      "sha256": "9b67c3f7c8ed876ebbd9a94d1f466f2b051dd7e928386d3d9e11fba0e994bcd5"
+    }
+  ]
+}

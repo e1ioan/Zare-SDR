@@ -1,0 +1,70 @@
+{
+  "unknown": {
+    "msg_type": 1,
+    "mmsi": 211234567,
+    "lon": 181,
+    "lat": 91,
+    "speed": 102.3,
+    "course": 360,
+    "heading": 511,
+    "turn": -128,
+    "second": 60,
+    "status": 15
+  },
+  "zero": {
+    "msg_type": 18,
+    "mmsi": 211234567,
+    "lon": 0,
+    "lat": 0,
+    "speed": 0,
+    "course": 0,
+    "heading": 0,
+    "second": 0
+  },
+  "saturated": {
+    "msg_type": 1,
+    "mmsi": 211234567,
+    "lon": -180,
+    "lat": -90,
+    "speed": 102.2,
+    "course": 359.9,
+    "heading": 359,
+    "turn": 10,
+    "second": 63
+  },
+  "auxiliary": {
+    "msg_type": 24,
+    "partno": 1,
+    "mmsi": 981234567,
+    "mothership_mmsi": 211234567,
+    "callsign": "A234567",
+    "ship_type": 52,
+    "to_bow": 100,
+    "to_stern": 370,
+    "to_port": 60,
+    "to_starboard": 7
+  },
+  "static-unknown": {
+    "msg_type": 5,
+    "mmsi": 211234567,
+    "shipname": "",
+    "callsign": "",
+    "imo": 0,
+    "month": 0,
+    "day": 0,
+    "hour": 24,
+    "minute": 60,
+    "draught": 0,
+    "destination": ""
+  },
+  "static-saturated": {
+    "msg_type": 5,
+    "mmsi": 211234567,
+    "shipname": "SATURATED",
+    "draught": 25.5,
+    "month": 12,
+    "day": 31,
+    "hour": 23,
+    "minute": 59
+  }
+}

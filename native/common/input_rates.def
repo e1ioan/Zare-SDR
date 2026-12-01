@@ -1,0 +1,15 @@
+// Reference source modes exercised by native qualification. Device capabilities select hardware
+// modes at runtime. Pool admission and individual conversion feasibility are property based.
+// Hz, raw packet path at the legacy block bound, pooled narrowband packet conversion.
+SDR_INPUT_RATE(250000, 0, 0)
+SDR_INPUT_RATE(1024000, 1, 1)
+SDR_INPUT_RATE(1536000, 1, 1)
+SDR_INPUT_RATE(1800000, 0, 1)
+SDR_INPUT_RATE(2000000, 0, 1)
+SDR_INPUT_RATE(2048000, 1, 1)
+SDR_INPUT_RATE(2400000, 0, 1)
+SDR_INPUT_RATE(2560000, 1, 1)
+SDR_INPUT_RATE(3200000, 0, 1)
+SDR_INPUT_RATE(5120000, 1, 1)
+SDR_INPUT_RATE(6144000, 1, 1)
+SDR_INPUT_RATE(8192000, 1, 1)

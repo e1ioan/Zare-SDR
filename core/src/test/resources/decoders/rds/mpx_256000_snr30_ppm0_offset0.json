@@ -1,0 +1,17 @@
+{
+  "kind": "independently scripted synthetic FM MPX, NOT off-air",
+  "rate_hz": 256000,
+  "rds_carrier_hz": 57000,
+  "symbols_per_second": 1187.5,
+  "pi_hex": "D3C2",
+  "ps": "TEST FM",
+  "rt": "HELLO FROM ZARE RDS",
+  "pty": 10,
+  "tp": true,
+  "ta": false,
+  "snr_db": 30,
+  "sample_clock_ppm": 0,
+  "rng_seed": 12345,
+  "generator": "tools/rds/generate_mpx_fixture.py",
+  "wav_file": "mpx_256000_snr30_ppm0_offset0.wav"
+}

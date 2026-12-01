@@ -1,0 +1,46 @@
+synthetic-phone	counters	595,5,63,348,179
+synthetic-phone	frame	2050047:2050293:123457790:8D4840D6202CC371C32CE0576098:4840D6:CRC:Identity(callsign=KLM1023, category=32)
+synthetic-phone	frame	2051071:2051317:123457790:8D40621D58C382D690C8AC2863A7:40621D:CRC:Airborne(cpr=Cpr(odd=false, latitude=93000, longitude=51372, geometric=false), altitude=Altitude(value=38000, kind=BAROMETRIC_FEET))
+synthetic-phone	frame	2052095:2052341:123457791:8D40621D58C386435CC412692AD6:40621D:CRC:Airborne(cpr=Cpr(odd=true, latitude=74158, longitude=50194, geometric=false), altitude=Altitude(value=38000, kind=BAROMETRIC_FEET))
+synthetic-phone	frame	2053119:2053365:123457791:8D485020994409940838175B284F:485020:CRC:Velocity(groundSpeedKnots=159.20113064925135, trackDegrees=182.8803775528476, headingDegrees=null, airspeedKnots=null, trueAirspeed=null, verticalFeetPerMinute=-832, verticalBarometric=false, gnssMinusBaroFeet=550)
+synthetic-phone	frame	2054143:2054389:123457792:8DA05F219B06B6AF189400CBC33F:A05F21:CRC:Velocity(groundSpeedKnots=null, trackDegrees=null, headingDegrees=243.984375, airspeedKnots=375, trueAirspeed=true, verticalFeetPerMinute=-2304, verticalBarometric=true, gnssMinusBaroFeet=null)
+clean-2000000	counters	25,5,0,0,20
+clean-2000000	frame	1999:2239:123456790:8D4840D6202CC371C32CE0576098:4840D6:CRC:Identity(callsign=KLM1023, category=32)
+clean-2000000	frame	2999:3239:123456790:8D40621D58C382D690C8AC2863A7:40621D:CRC:Airborne(cpr=Cpr(odd=false, latitude=93000, longitude=51372, geometric=false), altitude=Altitude(value=38000, kind=BAROMETRIC_FEET))
+clean-2000000	frame	3999:4239:123456791:8D40621D58C386435CC412692AD6:40621D:CRC:Airborne(cpr=Cpr(odd=true, latitude=74158, longitude=50194, geometric=false), altitude=Altitude(value=38000, kind=BAROMETRIC_FEET))
+clean-2000000	frame	4999:5239:123456791:8D485020994409940838175B284F:485020:CRC:Velocity(groundSpeedKnots=159.20113064925135, trackDegrees=182.8803775528476, headingDegrees=null, airspeedKnots=null, trueAirspeed=null, verticalFeetPerMinute=-832, verticalBarometric=false, gnssMinusBaroFeet=550)
+clean-2000000	frame	5999:6239:123456792:8DA05F219B06B6AF189400CBC33F:A05F21:CRC:Velocity(groundSpeedKnots=null, trackDegrees=null, headingDegrees=243.984375, airspeedKnots=375, trueAirspeed=true, verticalFeetPerMinute=-2304, verticalBarometric=true, gnssMinusBaroFeet=null)
+clean-2048000	counters	39,5,8,1,25
+clean-2048000	frame	2047:2293:123456790:8D4840D6202CC371C32CE0576098:4840D6:CRC:Identity(callsign=KLM1023, category=32)
+clean-2048000	frame	3071:3317:123456790:8D40621D58C382D690C8AC2863A7:40621D:CRC:Airborne(cpr=Cpr(odd=false, latitude=93000, longitude=51372, geometric=false), altitude=Altitude(value=38000, kind=BAROMETRIC_FEET))
+clean-2048000	frame	4095:4341:123456791:8D40621D58C386435CC412692AD6:40621D:CRC:Airborne(cpr=Cpr(odd=true, latitude=74158, longitude=50194, geometric=false), altitude=Altitude(value=38000, kind=BAROMETRIC_FEET))
+clean-2048000	frame	5119:5365:123456791:8D485020994409940838175B284F:485020:CRC:Velocity(groundSpeedKnots=159.20113064925135, trackDegrees=182.8803775528476, headingDegrees=null, airspeedKnots=null, trueAirspeed=null, verticalFeetPerMinute=-832, verticalBarometric=false, gnssMinusBaroFeet=550)
+clean-2048000	frame	6143:6389:123456792:8DA05F219B06B6AF189400CBC33F:A05F21:CRC:Velocity(groundSpeedKnots=null, trackDegrees=null, headingDegrees=243.984375, airspeedKnots=375, trueAirspeed=true, verticalFeetPerMinute=-2304, verticalBarometric=true, gnssMinusBaroFeet=null)
+impaired-2048000	counters	442,5,54,233,150
+impaired-2048000	frame	2047:2293:123456790:8D4840D6202CC371C32CE0576098:4840D6:CRC:Identity(callsign=KLM1023, category=32)
+impaired-2048000	frame	3071:3317:123456790:8D40621D58C382D690C8AC2863A7:40621D:CRC:Airborne(cpr=Cpr(odd=false, latitude=93000, longitude=51372, geometric=false), altitude=Altitude(value=38000, kind=BAROMETRIC_FEET))
+impaired-2048000	frame	4095:4341:123456791:8D40621D58C386435CC412692AD6:40621D:CRC:Airborne(cpr=Cpr(odd=true, latitude=74158, longitude=50194, geometric=false), altitude=Altitude(value=38000, kind=BAROMETRIC_FEET))
+impaired-2048000	frame	5119:5365:123456791:8D485020994409940838175B284F:485020:CRC:Velocity(groundSpeedKnots=159.20113064925135, trackDegrees=182.8803775528476, headingDegrees=null, airspeedKnots=null, trueAirspeed=null, verticalFeetPerMinute=-832, verticalBarometric=false, gnssMinusBaroFeet=550)
+impaired-2048000	frame	6143:6389:123456792:8DA05F219B06B6AF189400CBC33F:A05F21:CRC:Velocity(groundSpeedKnots=null, trackDegrees=null, headingDegrees=243.984375, airspeedKnots=375, trueAirspeed=true, verticalFeetPerMinute=-2304, verticalBarometric=true, gnssMinusBaroFeet=null)
+stress-2048000	counters	435,5,50,233,147
+stress-2048000	frame	2047:2293:123456790:8D4840D6202CC371C32CE0576098:4840D6:CRC:Identity(callsign=KLM1023, category=32)
+stress-2048000	frame	3071:3317:123456790:8D40621D58C382D690C8AC2863A7:40621D:CRC:Airborne(cpr=Cpr(odd=false, latitude=93000, longitude=51372, geometric=false), altitude=Altitude(value=38000, kind=BAROMETRIC_FEET))
+stress-2048000	frame	4095:4341:123456791:8D40621D58C386435CC412692AD6:40621D:CRC:Airborne(cpr=Cpr(odd=true, latitude=74158, longitude=50194, geometric=false), altitude=Altitude(value=38000, kind=BAROMETRIC_FEET))
+stress-2048000	frame	5119:5365:123456791:8D485020994409940838175B284F:485020:CRC:Velocity(groundSpeedKnots=159.20113064925135, trackDegrees=182.8803775528476, headingDegrees=null, airspeedKnots=null, trueAirspeed=null, verticalFeetPerMinute=-832, verticalBarometric=false, gnssMinusBaroFeet=550)
+stress-2048000	frame	6143:6389:123456792:8DA05F219B06B6AF189400CBC33F:A05F21:CRC:Velocity(groundSpeedKnots=null, trackDegrees=null, headingDegrees=243.984375, airspeedKnots=375, trueAirspeed=true, verticalFeetPerMinute=-2304, verticalBarometric=true, gnssMinusBaroFeet=null)
+parity-2000000	counters	255,3,64,81,107
+parity-2000000	frame	509:749:123456789:8D4840D6202CC371C32CE0576098:4840D6:CRC:Identity(callsign=KLM1023, category=32)
+parity-2000000	frame	1009:1137:123456789:20000000C82689:4840D6:AP-known-ICAO:Surveillance(altitude=null, squawk=null)
+parity-2000000	frame	1509:1637:123456789:584840D67C7C10:4840D6:PI-II0:Unsupported(typeCode=null)
+short-eof-2000000	counters	5,1,0,1,2
+short-eof-2000000	frame	9:137:123456789:584840D67C7C10:4840D6:PI-II0:Unsupported(typeCode=null)
+truncated-long-2000000	counters	26,0,0,6,8
+parity-2048000	counters	273,3,69,88,113
+parity-2048000	frame	521:767:123456789:8D4840D6202CC371C32CE0576098:4840D6:CRC:Identity(callsign=KLM1023, category=32)
+parity-2048000	frame	1033:1164:123456789:20000000C82689:4840D6:AP-known-ICAO:Surveillance(altitude=null, squawk=null)
+parity-2048000	frame	1545:1676:123456789:584840D67C7C10:4840D6:PI-II0:Unsupported(typeCode=null)
+short-eof-2048000	counters	9,1,0,3,5
+short-eof-2048000	frame	9:140:123456789:584840D67C7C10:4840D6:PI-II0:Unsupported(typeCode=null)
+truncated-long-2048000	counters	24,0,0,2,12
+uniform-noise	counters	682,0,101,287,294
+gaussian-noise	counters	5478,0,582,2941,1955

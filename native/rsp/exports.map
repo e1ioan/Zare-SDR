@@ -1,0 +1,1 @@
+{ global: Java_dev_carpathian_sdr_rsp_NativeRsp_*; local: *; };

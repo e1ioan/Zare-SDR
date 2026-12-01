@@ -1,0 +1,206 @@
+{
+  "oracleRepository": "https://github.com/merbanan/rtl_433",
+  "oracleCommit": "f35183aaf1d2d905d422fd70bcae4eb7349d6186",
+  "oracleSourceSha256": "6920df3b291359ed36fd9ba04d9cf67d82a235f609612071d3208f925b85523f",
+  "captures": {
+    "repository": "https://github.com/merbanan/rtl_433_tests",
+    "commit": "1aa8c29d6b9383739d1aeed495dbc5069b704392",
+    "files": {
+      "nexus": "tests/nexus/01/gfile001",
+      "rubicson": "tests/rubicson/02/ch1-26.8-433.92M_250k",
+      "bresser": "tests/bresser_3ch/gfile001",
+      "wh2": "tests/fineoffset/fineoffset_wh2/01/gfile001",
+      "wh2a": "tests/fineoffset/fineoffset_wh2A/01/g001_433.92M_250k",
+      "wh5": "tests/fineoffset/fineoffset_wh2/02/g007_433.92M_250k"
+    },
+    "originalSampleRate": 250000,
+    "format": "CU8",
+    "receiverCenterHz": 433920000
+  },
+  "referenceOnly": true,
+  "runtime": "Original Kotlin; no rtl_433 runtime adoption",
+  "nominalTestCenterHz": 433920000,
+  "centerCaveat": "Filenames/readmes declare 433.92 MHz where available. Old generic gfile names do not prove hardware center; use nominal test metadata, not a calibrated transmitter frequency.",
+  "records": [
+    {
+      "file": "nexus-1024000.cu8",
+      "rate": 1024000,
+      "format": "CU8",
+      "sourceFile": "nexus.cu8",
+      "sourceSha256": "e4a27a908b69e20fc416d84492608226b42db77f53a3f6d9dd5c3b4c951c2598",
+      "sha256": "be77b38a990dc91332d1c9a708dd109917d5fc7cfffb08d158d8c600f836d4d5",
+      "expectedReports": 1,
+      "synthetic": false,
+      "conversion": "SciPy rational resampling from original 250 kHz capture; no frequency translation"
+    },
+    {
+      "file": "nexus-2048000.cu8",
+      "rate": 2048000,
+      "format": "CU8",
+      "sourceFile": "nexus.cu8",
+      "sourceSha256": "e4a27a908b69e20fc416d84492608226b42db77f53a3f6d9dd5c3b4c951c2598",
+      "sha256": "b73442deca295d76e363bb448ea88016724c41b170f6f9fd46947c42c373d3dd",
+      "expectedReports": 1,
+      "synthetic": false,
+      "conversion": "SciPy rational resampling from original 250 kHz capture; no frequency translation"
+    },
+    {
+      "file": "rubicson-1024000.cu8",
+      "rate": 1024000,
+      "format": "CU8",
+      "sourceFile": "rubicson.cu8",
+      "sourceSha256": "65d0e7d21d7b0561c723fb868adf53f199482694ba7834a8cc7de11d6fe3af9a",
+      "sha256": "f6b2c5c29a25bae2d4c392f3a5c828636308cea175d41efa0a22b0d4fe03da64",
+      "expectedReports": 1,
+      "synthetic": false,
+      "conversion": "SciPy rational resampling from original 250 kHz capture; no frequency translation"
+    },
+    {
+      "file": "bresser-1024000.cu8",
+      "rate": 1024000,
+      "format": "CU8",
+      "sourceFile": "bresser.cu8",
+      "sourceSha256": "aa0bf0ba8cd03dbccb6e5a9cbadb4876c69e1392897a77d787c92dbda68bdf15",
+      "sha256": "539042dee8ab301bd2b17c1d521e19076dd3fb8591684d59a23155f2245daf8f",
+      "expectedReports": 1,
+      "synthetic": false,
+      "conversion": "SciPy rational resampling from original 250 kHz capture; no frequency translation"
+    },
+    {
+      "file": "wh2-1024000.cu8",
+      "rate": 1024000,
+      "format": "CU8",
+      "sourceFile": "wh2.cu8",
+      "sourceSha256": "b68fa16227ebb86e77f70f17409f9ce59d1542d787d002c9295afcb50ef71393",
+      "sha256": "56b7f6fe2ba10a3de4696b9cf3852e47e998d0e10d827667242889f674258621",
+      "expectedReports": 1,
+      "synthetic": false,
+      "conversion": "SciPy rational resampling from original 250 kHz capture; no frequency translation"
+    },
+    {
+      "file": "wh2-2048000.cu8",
+      "rate": 2048000,
+      "format": "CU8",
+      "sourceFile": "wh2.cu8",
+      "sourceSha256": "b68fa16227ebb86e77f70f17409f9ce59d1542d787d002c9295afcb50ef71393",
+      "sha256": "d5c5b0ae58fa45d02be961696d0ba416d27baf5aa627888be0cee4abe9e05d7e",
+      "expectedReports": 1,
+      "synthetic": false,
+      "conversion": "SciPy rational resampling from original 250 kHz capture; no frequency translation"
+    },
+    {
+      "file": "wh2a-1024000.cu8",
+      "rate": 1024000,
+      "format": "CU8",
+      "sourceFile": "wh2a.cu8",
+      "sourceSha256": "b392fe8ed2a2a3851922700f11638127d9361aa5cf07df289ea39857057743af",
+      "sha256": "71aeda89de0221f766bd82c9e50f6312b1dfaf6629711b529729c24fbc53624a",
+      "expectedReports": 1,
+      "synthetic": false,
+      "conversion": "SciPy rational resampling from original 250 kHz capture; no frequency translation"
+    },
+    {
+      "file": "wh5-1024000.cu8",
+      "rate": 1024000,
+      "format": "CU8",
+      "sourceFile": "wh5.cu8",
+      "sourceSha256": "574610f047ff6bc29561d437b5006fdb03ba03659123085dffc4171426d8ee85",
+      "sha256": "1b9341824eddcc0dfe25f8baf5faad116042f870e741fa93d8702e58f236ffe4",
+      "expectedReports": 0,
+      "synthetic": false,
+      "conversion": "SciPy rational resampling from original 250 kHz capture; no frequency translation"
+    }
+  ],
+  "files": [
+    {
+      "file": "bresser-1024000.cu8",
+      "sha256": "539042dee8ab301bd2b17c1d521e19076dd3fb8591684d59a23155f2245daf8f",
+      "bytes": 1610614
+    },
+    {
+      "file": "bresser-1024000.oracle.jsonl",
+      "sha256": "395b1c35a915aa8982e9e21ce17749743f832623dc649112c07cbe5f41ffd5a2",
+      "bytes": 146
+    },
+    {
+      "file": "expected.tsv",
+      "sha256": "11dd3b0a9828d9c488fb2ba1191581e7beb365388ece805abecbe34548f28708",
+      "bytes": 343
+    },
+    {
+      "file": "nexus-1024000.cu8",
+      "sha256": "be77b38a990dc91332d1c9a708dd109917d5fc7cfffb08d158d8c600f836d4d5",
+      "bytes": 2147484
+    },
+    {
+      "file": "nexus-1024000.oracle.jsonl",
+      "sha256": "39add492514b3788efc4810cfb4f195f8d4b72a34d8bf356e88f03fd6ac738b4",
+      "bytes": 125
+    },
+    {
+      "file": "nexus-2048000.cu8",
+      "sha256": "b73442deca295d76e363bb448ea88016724c41b170f6f9fd46947c42c373d3dd",
+      "bytes": 4294968
+    },
+    {
+      "file": "nexus-2048000.oracle.jsonl",
+      "sha256": "fac650ada7df8053f57c8256e260a555fc878e78010c25b60763ce97e5d1af53",
+      "bytes": 125
+    },
+    {
+      "file": "rubicson-1024000.cu8",
+      "sha256": "f6b2c5c29a25bae2d4c392f3a5c828636308cea175d41efa0a22b0d4fe03da64",
+      "bytes": 1610614
+    },
+    {
+      "file": "rubicson-1024000.oracle.jsonl",
+      "sha256": "c75f6cd97cfe1813cffe2fc2b084e1ee353fb7e74a34361e57abfa6a9aa9e821",
+      "bytes": 134
+    },
+    {
+      "file": "vectors.tsv",
+      "sha256": "407d6f8b68118906366c3b1ac1d9e07ba58f278718ab18279187a1a6c5358b4d",
+      "bytes": 400
+    },
+    {
+      "file": "wh2-1024000.cu8",
+      "sha256": "56b7f6fe2ba10a3de4696b9cf3852e47e998d0e10d827667242889f674258621",
+      "bytes": 536872
+    },
+    {
+      "file": "wh2-1024000.oracle.jsonl",
+      "sha256": "56560c6ee4ffe6032e025c16cc2e6eb2bf85dec59f56f8816867e99751656447",
+      "bytes": 114
+    },
+    {
+      "file": "wh2-2048000.cu8",
+      "sha256": "d5c5b0ae58fa45d02be961696d0ba416d27baf5aa627888be0cee4abe9e05d7e",
+      "bytes": 1073742
+    },
+    {
+      "file": "wh2-2048000.oracle.jsonl",
+      "sha256": "64ff588f11f2fa163093793661198450ac4428db9bbd9ccec6630d63ccc28baf",
+      "bytes": 114
+    },
+    {
+      "file": "wh2a-1024000.cu8",
+      "sha256": "71aeda89de0221f766bd82c9e50f6312b1dfaf6629711b529729c24fbc53624a",
+      "bytes": 536872
+    },
+    {
+      "file": "wh2a-1024000.oracle.jsonl",
+      "sha256": "0863b3daba0374715ab2de8251f53f1bca6ac94f9c7b461e6f2d32cea76f2157",
+      "bytes": 113
+    },
+    {
+      "file": "wh5-1024000.cu8",
+      "sha256": "1b9341824eddcc0dfe25f8baf5faad116042f870e741fa93d8702e58f236ffe4",
+      "bytes": 536872
+    },
+    {
+      "file": "wh5-1024000.oracle.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ]
+}

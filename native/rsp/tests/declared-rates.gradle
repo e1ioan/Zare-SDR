@@ -1,0 +1,20 @@
+// Run the scoped desktop contract test against tools/rsp/run_validation.py's host library.
+// Use -PrspHostLib=/absolute/path/to/host and -PrspMockModel=RSP1A or RSP1B.
+gradle.beforeProject { p ->
+    if (p.path == ':app') {
+        p.plugins.withId('com.android.application') {
+            p.android.sourceSets.getByName('test').java.srcDir(p.rootProject.file('native/rsp/tests'))
+        }
+        p.tasks.withType(Test).configureEach {
+            def model = p.providers.gradleProperty('rspMockModel').get()
+            def lib = p.file(p.providers.gradleProperty('rspHostLib').get())
+            if (!(model in ['RSP1A', 'RSP1B'])) throw new GradleException('Unknown RSP mock model')
+            inputs.property('rspMockModel', model)
+            inputs.file(new File(lib, 'libzare_rsp_probe.so'))
+            // Robolectric loads the JNI bridge in a separate class loader.
+            forkEvery = 1
+            environment 'ZARE_RSP_MOCK_MODEL', model
+            systemProperty 'java.library.path', lib.absolutePath
+        }
+    }
+}

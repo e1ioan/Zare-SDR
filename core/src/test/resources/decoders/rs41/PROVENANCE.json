@@ -1,0 +1,107 @@
+{
+  "referenceRepository": "https://github.com/rs1729/RS",
+  "commit": "89b1ea7f3371d99c630f6734c42014d88e667853",
+  "license": "GPL-3.0 test only",
+  "runtime": "Original Kotlin; no GPL runtime dependency",
+  "sourceArchiveSha256": "667dd013d8d9e71df2f9f6726a4ff1962147d91af6d612f9d4c21556f79d9d92",
+  "recordings": "First 12 seconds, unchanged samples, of upstream rs41/wav files; mono 8-bit 48000 Hz FM audio, not IQ",
+  "iq": "Synthetic CU8 GFSK from external standard/extended wire frames, 2400 Hz deviation, exact declared rate. Independent oracle uses SciPy FM frontend, not Zare frontend.",
+  "impairments": "impaired-1024000: +1800 Hz carrier, +30 ppm bit clock, Gaussian complex noise sigma=7 counts, magnitude=70 counts",
+  "files": [
+    {
+      "file": "clean-1024000.cu8",
+      "bytes": 4225706,
+      "sha256": "5b942e61830fe5264043728bb9d2c73e04651550843ce81f71d8f80c4708e109"
+    },
+    {
+      "file": "clean-1024000.oracle.jsonl",
+      "bytes": 785,
+      "sha256": "64e8cbc3b601ddac17c5444502bbb695f39e385ca38b6f103eba088c8ed3d8bf"
+    },
+    {
+      "file": "clean-1024000.oracle.tsv",
+      "bytes": 145,
+      "sha256": "438f7410afa847d0ad1435620fbc653af243b811b836a1faa6df6aad88bc174a"
+    },
+    {
+      "file": "clean-2048000.cu8",
+      "bytes": 8451412,
+      "sha256": "87ef322243d116bc420555609a6ec8521985c5e77c930a644fa7561351b607c0"
+    },
+    {
+      "file": "clean-2048000.oracle.jsonl",
+      "bytes": 785,
+      "sha256": "64e8cbc3b601ddac17c5444502bbb695f39e385ca38b6f103eba088c8ed3d8bf"
+    },
+    {
+      "file": "clean-2048000.oracle.tsv",
+      "bytes": 145,
+      "sha256": "438f7410afa847d0ad1435620fbc653af243b811b836a1faa6df6aad88bc174a"
+    },
+    {
+      "file": "impaired-1024000.cu8",
+      "bytes": 4225706,
+      "sha256": "d6f9a78bc106d1917d6305871fe8cc11347ccd52394c7ec83022b4b6373b0a7c"
+    },
+    {
+      "file": "impaired-1024000.oracle.jsonl",
+      "bytes": 785,
+      "sha256": "64e8cbc3b601ddac17c5444502bbb695f39e385ca38b6f103eba088c8ed3d8bf"
+    },
+    {
+      "file": "impaired-1024000.oracle.tsv",
+      "bytes": 145,
+      "sha256": "438f7410afa847d0ad1435620fbc653af243b811b836a1faa6df6aad88bc174a"
+    },
+    {
+      "file": "published.hex",
+      "bytes": 1678,
+      "sha256": "b6fb200618517bcc4400743265b6ef6ef84fa952cfbd629dd542d933b33e02fa"
+    },
+    {
+      "file": "published.oracle.jsonl",
+      "bytes": 785,
+      "sha256": "64e8cbc3b601ddac17c5444502bbb695f39e385ca38b6f103eba088c8ed3d8bf"
+    },
+    {
+      "file": "published.oracle.tsv",
+      "bytes": 145,
+      "sha256": "438f7410afa847d0ad1435620fbc653af243b811b836a1faa6df6aad88bc174a"
+    },
+    {
+      "file": "real-20140717_402MHz.oracle.jsonl",
+      "bytes": 4089,
+      "sha256": "ffbe0c137cf43302b75f2186f84bfa9eb89d281ca7c749f394528c2c3be4de34"
+    },
+    {
+      "file": "real-20140717_402MHz.oracle.tsv",
+      "bytes": 865,
+      "sha256": "376b33a77a72f22bcc369138f3dd24888f4e7241f6243add217b95101aaf43db"
+    },
+    {
+      "file": "real-20140717_402MHz.wav",
+      "bytes": 576044,
+      "sha256": "bf385743faff9b58fcc11c57d7053c7f77ed1482f088751789653147b24161b5"
+    },
+    {
+      "file": "real-rs41pre_20150802.oracle.jsonl",
+      "bytes": 3631,
+      "sha256": "5243c60bd8efd6f21fa8b6f3a5f0b8f1f929ada82c3fb8e793e9db64d7dc6012"
+    },
+    {
+      "file": "real-rs41pre_20150802.oracle.tsv",
+      "bytes": 847,
+      "sha256": "ee35f9655f0936622f187494af098364d9cb3c2f43e69814a557a3acd567bdef"
+    },
+    {
+      "file": "real-rs41pre_20150802.wav",
+      "bytes": 576044,
+      "sha256": "3dc62b4a87048bff02010732b1974a8337db33bc88e2b6fac1c6008a3becb91a"
+    },
+    {
+      "file": "variants.tsv",
+      "bytes": 6558,
+      "sha256": "d3520080432803a205d74da3c41ec77cd7a869006da79eca0d5e819d2acad6d7"
+    }
+  ]
+}

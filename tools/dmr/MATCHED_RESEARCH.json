@@ -1,0 +1,75 @@
+{
+  "scope": "Read-only upstream research; not new runtime/vendor dependencies",
+  "files": [
+    {
+      "project": "DSheirer/sdrtrunk",
+      "commit": "ba16c8b377b0d75140da573c0c3607d3a614e945",
+      "path": "src/main/java/io/github/dsheirer/module/decode/dmr/DMRDecoder.java",
+      "sha256": "9cd540e3221b69a7d3346f2cb39b8a1ddaea134a1b5d349767dea1e8bbcdaed1",
+      "url": "https://github.com/DSheirer/sdrtrunk/blob/ba16c8b377b0d75140da573c0c3607d3a614e945/src/main/java/io/github/dsheirer/module/decode/dmr/DMRDecoder.java"
+    },
+    {
+      "project": "DSheirer/sdrtrunk",
+      "commit": "ba16c8b377b0d75140da573c0c3607d3a614e945",
+      "path": "src/main/java/io/github/dsheirer/module/decode/dmr/DMRSymbolProcessor.java",
+      "sha256": "39e393fbc38b4b37cde49bcad7e2993fb9c5dc2b46e0e9adf68a18160cacdee7",
+      "url": "https://github.com/DSheirer/sdrtrunk/blob/ba16c8b377b0d75140da573c0c3607d3a614e945/src/main/java/io/github/dsheirer/module/decode/dmr/DMRSymbolProcessor.java"
+    },
+    {
+      "project": "DSheirer/sdrtrunk",
+      "commit": "ba16c8b377b0d75140da573c0c3607d3a614e945",
+      "path": "src/main/java/io/github/dsheirer/dsp/c4fm/C4FMSymbolProcessor.java",
+      "sha256": "c6e76a73a487757a6beac2bb7fc4d92bc89f3818e636980c9a2dd2f779951218",
+      "url": "https://github.com/DSheirer/sdrtrunk/blob/ba16c8b377b0d75140da573c0c3607d3a614e945/src/main/java/io/github/dsheirer/dsp/c4fm/C4FMSymbolProcessor.java"
+    },
+    {
+      "project": "DSheirer/sdrtrunk",
+      "commit": "ba16c8b377b0d75140da573c0c3607d3a614e945",
+      "path": "src/main/java/io/github/dsheirer/module/decode/dmr/message/data/lc/LCOpcode.java",
+      "sha256": "4d91563c195813d3923d3d0628bff9cde15e6e5201f0d233378e8e07ddaba06f",
+      "url": "https://github.com/DSheirer/sdrtrunk/blob/ba16c8b377b0d75140da573c0c3607d3a614e945/src/main/java/io/github/dsheirer/module/decode/dmr/message/data/lc/LCOpcode.java"
+    },
+    {
+      "project": "DSheirer/sdrtrunk",
+      "commit": "ba16c8b377b0d75140da573c0c3607d3a614e945",
+      "path": "src/main/java/io/github/dsheirer/module/decode/dmr/message/data/lc/LCMessageFactory.java",
+      "sha256": "fef1443f001a1cbfb02b181abfd5b442da2dbc329b79446c5221450df4fbd6c5",
+      "url": "https://github.com/DSheirer/sdrtrunk/blob/ba16c8b377b0d75140da573c0c3607d3a614e945/src/main/java/io/github/dsheirer/module/decode/dmr/message/data/lc/LCMessageFactory.java"
+    },
+    {
+      "project": "DSheirer/sdrtrunk",
+      "commit": "ba16c8b377b0d75140da573c0c3607d3a614e945",
+      "path": "src/main/java/io/github/dsheirer/module/decode/dmr/message/data/lc/full/motorola/MotorolaGroupVoiceChannelUser.java",
+      "sha256": "47d84586d86f921e1878d274c202a55ce244de819686d2a04ca48bde238c1af4",
+      "url": "https://github.com/DSheirer/sdrtrunk/blob/ba16c8b377b0d75140da573c0c3607d3a614e945/src/main/java/io/github/dsheirer/module/decode/dmr/message/data/lc/full/motorola/MotorolaGroupVoiceChannelUser.java"
+    },
+    {
+      "project": "DSheirer/sdrtrunk",
+      "commit": "ba16c8b377b0d75140da573c0c3607d3a614e945",
+      "path": "src/main/java/io/github/dsheirer/module/decode/dmr/message/type/ServiceOptions.java",
+      "sha256": "c0ce1a454181c2773cff9669b0dbf0c7f6dcda5fed9fac24bbc91614aa28433e",
+      "url": "https://github.com/DSheirer/sdrtrunk/blob/ba16c8b377b0d75140da573c0c3607d3a614e945/src/main/java/io/github/dsheirer/module/decode/dmr/message/type/ServiceOptions.java"
+    },
+    {
+      "project": "boatbod/op25",
+      "commit": "718e589a8ef075143b0c861e7d4a1b01eac0cf64",
+      "path": "op25/gr-op25_repeater/apps/p25_demodulator.py",
+      "sha256": "9ab98ceca9527c7689c2446bf506cba18a91be73c7289f80bc6239e5e4e2c33f",
+      "url": "https://github.com/boatbod/op25/blob/718e589a8ef075143b0c861e7d4a1b01eac0cf64/op25/gr-op25_repeater/apps/p25_demodulator.py"
+    },
+    {
+      "project": "boatbod/op25",
+      "commit": "718e589a8ef075143b0c861e7d4a1b01eac0cf64",
+      "path": "op25/gr-op25/lib/fsk4_demod_ff_impl.cc",
+      "sha256": "dd61949a451511758605cf62356f3dc720bedd646baf12a32fef21accd21a476",
+      "url": "https://github.com/boatbod/op25/blob/718e589a8ef075143b0c861e7d4a1b01eac0cf64/op25/gr-op25/lib/fsk4_demod_ff_impl.cc"
+    },
+    {
+      "project": "f4exb/sdrangel",
+      "commit": "596a3ac9389d50690b8e08eceb24e8e580cff10a",
+      "path": "plugins/channelrx/demoddsd/dsddemodsink.cpp",
+      "sha256": "fd10a9914ee02672a2adbcc40efa038bb219972e914587657bdd41e1a9e797b7",
+      "url": "https://github.com/f4exb/sdrangel/blob/596a3ac9389d50690b8e08eceb24e8e580cff10a/plugins/channelrx/demoddsd/dsddemodsink.cpp"
+    }
+  ]
+}

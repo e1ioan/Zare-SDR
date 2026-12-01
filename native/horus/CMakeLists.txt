@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(zare_horus LANGUAGES C CXX)
+add_library(zare_horus STATIC horus_modem.cpp vendor/fsk.c vendor/kiss_fft.c vendor/golay23.c vendor/horus_l2.c vendor/horus_api.c)
+set_target_properties(zare_horus PROPERTIES POSITION_INDEPENDENT_CODE ON)
+target_compile_features(zare_horus PUBLIC cxx_std_17)
+target_compile_definitions(zare_horus PRIVATE KISS_FFT_USE_ALLOCA HORUS_L2_RX INTERLEAVER SCRAMBLER)
+target_compile_options(zare_horus PRIVATE -include ${CMAKE_CURRENT_SOURCE_DIR}/symbols.h -O3 -ffp-contract=off)
+target_link_libraries(zare_horus PUBLIC m)

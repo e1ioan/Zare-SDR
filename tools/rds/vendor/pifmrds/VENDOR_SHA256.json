@@ -1,0 +1,46 @@
+{
+  "repository": "https://github.com/ChristopheJacquet/PiFmRds",
+  "revision": "777f8e52648b88156483d067e24e0b8682abe8c1",
+  "files": [
+    {
+      "path": "LICENSE",
+      "upstream_path": "LICENSE",
+      "sha256": "fe3eea6c599e23a00c08c5f5cb2320c30adc8f8687db5fcec9b79a662c53ff6b"
+    },
+    {
+      "path": "generate_waveforms.py",
+      "upstream_path": "src/generate_waveforms.py",
+      "sha256": "3336dc4022d41a375a03516606c55c7cfe343a9ad7704ab98cf8d247542114a0"
+    },
+    {
+      "path": "rds.c",
+      "upstream_path": "src/rds.c",
+      "sha256": "554206549f4cd417a3694e138afecac368750b8fd9f93dd5c70841a3878ff921"
+    },
+    {
+      "path": "rds.h",
+      "upstream_path": "src/rds.h",
+      "sha256": "85d361a7405c32e02a03619007f0d1766a3c276d0a553e5465fd6d3c1d015bbc"
+    },
+    {
+      "path": "rds_strings.c",
+      "upstream_path": "src/rds_strings.c",
+      "sha256": "62ed12e4efe39345dd3d05f742e79e3ca76d95deb5e66de3c626de7b02093e3a"
+    },
+    {
+      "path": "rds_strings.h",
+      "upstream_path": "src/rds_strings.h",
+      "sha256": "f08967ea674bbc1e95c5888f01c208ba692a27f9e0f952189a0f5934f9754af9"
+    },
+    {
+      "path": "waveforms.c",
+      "upstream_path": "src/waveforms.c",
+      "sha256": "0b40a7d66a8fdb905f6c51699417e06aa52777e5357a87074b92942913a3bd12"
+    },
+    {
+      "path": "waveforms.h",
+      "upstream_path": "src/waveforms.h",
+      "sha256": "3aa5568309af20b524f717dc75df0ebacbe94fa19af2763427a2c1724d3582b7"
+    }
+  ]
+}

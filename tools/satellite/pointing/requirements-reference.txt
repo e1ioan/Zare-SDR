@@ -1,0 +1,5 @@
+astropy==8.0.2
+pyerfa==2.0.1.5
+numpy==2.3.5
+scipy==1.17.0
+astropy-iers-data==0.2026.11.16.0.37.44

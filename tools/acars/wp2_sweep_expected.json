@@ -1,0 +1,22 @@
+{
+  "Pool CS16 at 2.000 MS/s": {
+    "last_at_or_above_90_before_first_failure_dbfs": -106,
+    "first_below_90_dbfs": -108,
+    "recrosses_90": false
+  },
+  "Pinned host adapter to 1.024 MS/s CU8": {
+    "last_at_or_above_90_before_first_failure_dbfs": -64,
+    "first_below_90_dbfs": -66,
+    "recrosses_90": false
+  },
+  "Direct RTL-equivalent 1.024 MS/s CU8": {
+    "last_at_or_above_90_before_first_failure_dbfs": -62,
+    "first_below_90_dbfs": -64,
+    "recrosses_90": false
+  },
+  "Pool A14 at 2.000 MS/s, \u221280 dBFS noise": {
+    "last_at_or_above_90_before_first_failure_dbfs": -90,
+    "first_below_90_dbfs": -92,
+    "recrosses_90": false
+  }
+}

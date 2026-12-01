@@ -1,0 +1,460 @@
+[
+  {
+    "channel": "A",
+    "index": 0,
+    "nmea": [
+      "!AIVDM,1,1,,A,139Lg1muAsOH`N0GRuD3K2iEP000,0*16"
+    ],
+    "wire_hex": "04325cbc1d7d47b7d8a1e0178bd5036c2c55800000282d",
+    "payload_hex": "04325cbc1d7d47b7d8a1e0178bd5036c2c55800000",
+    "expected": {
+      "msg_type": 1,
+      "repeat": 0,
+      "mmsi": 211234567,
+      "status": 5,
+      "turn": -5.0,
+      "speed": 12.3,
+      "accuracy": false,
+      "lon": -8.6,
+      "lat": 41.15,
+      "course": 87.6,
+      "heading": 88,
+      "second": 42,
+      "maneuver": 3,
+      "raim": false,
+      "radio": 0
+    }
+  },
+  {
+    "channel": "A",
+    "index": 1,
+    "nmea": [
+      "!AIVDM,1,1,,A,239Lg1muAsOH`N0GRuD3K2iEP000,0*15"
+    ],
+    "wire_hex": "08325cbc1d7d47b7d8a1e0178bd5036c2c55800000e943",
+    "payload_hex": "08325cbc1d7d47b7d8a1e0178bd5036c2c55800000",
+    "expected": {
+      "msg_type": 2,
+      "repeat": 0,
+      "mmsi": 211234567,
+      "status": 5,
+      "turn": -5.0,
+      "speed": 12.3,
+      "accuracy": false,
+      "lon": -8.6,
+      "lat": 41.15,
+      "course": 87.6,
+      "heading": 88,
+      "second": 42,
+      "maneuver": 3,
+      "raim": false,
+      "radio": 0
+    }
+  },
+  {
+    "channel": "A",
+    "index": 2,
+    "nmea": [
+      "!AIVDM,1,1,,A,339Lg1muAsOH`N0GRuD3K2iEP000,0*14"
+    ],
+    "wire_hex": "0c325cbc1d7d47b7d8a1e0178bd5036c2c55800000599e",
+    "payload_hex": "0c325cbc1d7d47b7d8a1e0178bd5036c2c55800000",
+    "expected": {
+      "msg_type": 3,
+      "repeat": 0,
+      "mmsi": 211234567,
+      "status": 5,
+      "turn": -5.0,
+      "speed": 12.3,
+      "accuracy": false,
+      "lon": -8.6,
+      "lat": 41.15,
+      "course": 87.6,
+      "heading": 88,
+      "second": 42,
+      "maneuver": 3,
+      "raim": false,
+      "radio": 0
+    }
+  },
+  {
+    "channel": "A",
+    "index": 3,
+    "nmea": [
+      "!AIVDM,1,1,,A,B39Lg1h0Non:7P5pgE0nhdE00000,0*7E"
+    ],
+    "wire_hex": "48325cbc1c007b7d8a1e0178bd5036c2c540000000c60d",
+    "payload_hex": "48325cbc1c007b7d8a1e0178bd5036c2c540000000",
+    "expected": {
+      "msg_type": 18,
+      "repeat": 0,
+      "mmsi": 211234567,
+      "reserved_1": 0,
+      "speed": 12.3,
+      "accuracy": false,
+      "lon": -8.6,
+      "lat": 41.15,
+      "course": 87.6,
+      "heading": 88,
+      "second": 42,
+      "reserved_2": 0,
+      "cs": false,
+      "display": false,
+      "dsc": false,
+      "band": false,
+      "msg22": false,
+      "assigned": false,
+      "raim": false,
+      "radio": 0
+    }
+  },
+  {
+    "channel": "A",
+    "index": 4,
+    "nmea": [
+      "!AIVDM,2,1,0,A,539Lg1h2<r8L=A@E=@1`58F1@E=@0000000000165`<562i>N:T3lU3h0000,0*7E",
+      "!AIVDM,2,2,0,A,00000000000,2*24"
+    ],
+    "wire_hex": "14325cbc1c0233a21c351415350068148581415350000000000000000046168305182c4e78a903d250f0000000000000000000000075a3",
+    "payload_hex": "14325cbc1c0233a21c351415350068148581415350000000000000000046168305182c4e78a903d250f00000000000000000000000",
+    "expected": {
+      "msg_type": 5,
+      "repeat": 0,
+      "mmsi": 211234567,
+      "ais_version": 0,
+      "imo": 9234567,
+      "callsign": "CTTEST",
+      "shipname": "ZARE TEST",
+      "ship_type": 70,
+      "to_bow": 45,
+      "to_stern": 12,
+      "to_port": 5,
+      "to_starboard": 6,
+      "epfd": 0,
+      "month": 11,
+      "day": 2,
+      "hour": 14,
+      "minute": 30,
+      "draught": 4.2,
+      "destination": "PORTO",
+      "dte": false
+    }
+  },
+  {
+    "channel": "A",
+    "index": 5,
+    "nmea": [
+      "!AIVDM,1,1,,A,H39Lg1i0u9@v1@E=@00000000000,0*24"
+    ],
+    "wire_hex": "60325cbc1c40f4943e05054d400000000000000000d562",
+    "payload_hex": "60325cbc1c40f4943e05054d400000000000000000",
+    "expected": {
+      "msg_type": 24,
+      "repeat": 0,
+      "mmsi": 211234567,
+      "partno": 0,
+      "shipname": "PORTO TEST"
+    }
+  },
+  {
+    "channel": "A",
+    "index": 6,
+    "nmea": [
+      "!AIVDM,1,1,,A,H39Lg1lT00000003DD5CD0102120,0*47"
+    ],
+    "wire_hex": "60325cbc1d24000000000003514153500040081080d2ce",
+    "payload_hex": "60325cbc1d24000000000003514153500040081080",
+    "expected": {
+      "msg_type": 24,
+      "repeat": 0,
+      "mmsi": 211234567,
+      "partno": 1,
+      "ship_type": 36,
+      "vendorid": "",
+      "model": 0,
+      "serial": 0,
+      "callsign": "CTTEST",
+      "to_bow": 8,
+      "to_stern": 2,
+      "to_port": 1,
+      "to_starboard": 2
+    }
+  },
+  {
+    "channel": "A",
+    "index": 7,
+    "nmea": [
+      "!AIVDM,1,1,,A,C39Lg1h0Non:7P5pgE0nhdE0:h`:L8:90`:V`0000000BPP10Q00,0*7E"
+    ],
+    "wire_hex": "4c325cbc1c007b7d8a1e0178bd5036c2c5402b0a0a7082890282a6a000000000004a0801021000ff4b",
+    "payload_hex": "4c325cbc1c007b7d8a1e0178bd5036c2c5402b0a0a7082890282a6a000000000004a0801021000",
+    "expected": {
+      "msg_type": 19,
+      "repeat": 0,
+      "mmsi": 211234567,
+      "reserved_1": 0,
+      "speed": 12.3,
+      "accuracy": false,
+      "lon": -8.6,
+      "lat": 41.15,
+      "course": 87.6,
+      "heading": 88,
+      "second": 42,
+      "reserved_2": 0,
+      "shipname": "EXTENDED TEST",
+      "ship_type": 37,
+      "to_bow": 8,
+      "to_stern": 2,
+      "to_port": 1,
+      "to_starboard": 2,
+      "epfd": 0,
+      "raim": false,
+      "dte": false,
+      "assigned": false
+    }
+  },
+  {
+    "channel": "A",
+    "index": 8,
+    "nmea": [
+      "!AIVDM,1,1,,A,>39Lg1i@E=@tpiT,2*22"
+    ],
+    "wire_hex": "38325cbc1c5054d43ce319a0b9",
+    "payload_hex": "38325cbc1c5054d43ce319",
+    "expected": {
+      "msg_type": 14,
+      "repeat": 0,
+      "mmsi": 211234567,
+      "text": "TESTONLY"
+    }
+  },
+  {
+    "channel": "B",
+    "index": 0,
+    "nmea": [
+      "!AIVDM,1,1,,B,13rsj05uAsOH`N0GRuD3K2iEP000,0*35"
+    ],
+    "wire_hex": "043ebbc8017d47b7d8a1e0178bd5036c2c558000008078",
+    "payload_hex": "043ebbc8017d47b7d8a1e0178bd5036c2c55800000",
+    "expected": {
+      "msg_type": 1,
+      "repeat": 0,
+      "mmsi": 263123456,
+      "status": 5,
+      "turn": -5.0,
+      "speed": 12.3,
+      "accuracy": false,
+      "lon": -8.6,
+      "lat": 41.15,
+      "course": 87.6,
+      "heading": 88,
+      "second": 42,
+      "maneuver": 3,
+      "raim": false,
+      "radio": 0
+    }
+  },
+  {
+    "channel": "B",
+    "index": 1,
+    "nmea": [
+      "!AIVDM,1,1,,B,23rsj05uAsOH`N0GRuD3K2iEP000,0*36"
+    ],
+    "wire_hex": "083ebbc8017d47b7d8a1e0178bd5036c2c558000004116",
+    "payload_hex": "083ebbc8017d47b7d8a1e0178bd5036c2c55800000",
+    "expected": {
+      "msg_type": 2,
+      "repeat": 0,
+      "mmsi": 263123456,
+      "status": 5,
+      "turn": -5.0,
+      "speed": 12.3,
+      "accuracy": false,
+      "lon": -8.6,
+      "lat": 41.15,
+      "course": 87.6,
+      "heading": 88,
+      "second": 42,
+      "maneuver": 3,
+      "raim": false,
+      "radio": 0
+    }
+  },
+  {
+    "channel": "B",
+    "index": 2,
+    "nmea": [
+      "!AIVDM,1,1,,B,33rsj05uAsOH`N0GRuD3K2iEP000,0*37"
+    ],
+    "wire_hex": "0c3ebbc8017d47b7d8a1e0178bd5036c2c55800000f1cb",
+    "payload_hex": "0c3ebbc8017d47b7d8a1e0178bd5036c2c55800000",
+    "expected": {
+      "msg_type": 3,
+      "repeat": 0,
+      "mmsi": 263123456,
+      "status": 5,
+      "turn": -5.0,
+      "speed": 12.3,
+      "accuracy": false,
+      "lon": -8.6,
+      "lat": 41.15,
+      "course": 87.6,
+      "heading": 88,
+      "second": 42,
+      "maneuver": 3,
+      "raim": false,
+      "radio": 0
+    }
+  },
+  {
+    "channel": "B",
+    "index": 3,
+    "nmea": [
+      "!AIVDM,1,1,,B,B3rsj000Non:7P5pgE0nhdE00000,0*5D"
+    ],
+    "wire_hex": "483ebbc800007b7d8a1e0178bd5036c2c5400000006e58",
+    "payload_hex": "483ebbc800007b7d8a1e0178bd5036c2c540000000",
+    "expected": {
+      "msg_type": 18,
+      "repeat": 0,
+      "mmsi": 263123456,
+      "reserved_1": 0,
+      "speed": 12.3,
+      "accuracy": false,
+      "lon": -8.6,
+      "lat": 41.15,
+      "course": 87.6,
+      "heading": 88,
+      "second": 42,
+      "reserved_2": 0,
+      "cs": false,
+      "display": false,
+      "dsc": false,
+      "band": false,
+      "msg22": false,
+      "assigned": false,
+      "raim": false,
+      "radio": 0
+    }
+  },
+  {
+    "channel": "B",
+    "index": 4,
+    "nmea": [
+      "!AIVDM,2,1,0,B,53rsj002<r8L=A@E=@1`58F1@E=@0000000000165`<562i>N:T3lU3h0000,0*5D",
+      "!AIVDM,2,2,0,B,00000000000,2*27"
+    ],
+    "wire_hex": "143ebbc8000233a21c351415350068148581415350000000000000000046168305182c4e78a903d250f0000000000000000000000009ca",
+    "payload_hex": "143ebbc8000233a21c351415350068148581415350000000000000000046168305182c4e78a903d250f00000000000000000000000",
+    "expected": {
+      "msg_type": 5,
+      "repeat": 0,
+      "mmsi": 263123456,
+      "ais_version": 0,
+      "imo": 9234567,
+      "callsign": "CTTEST",
+      "shipname": "ZARE TEST",
+      "ship_type": 70,
+      "to_bow": 45,
+      "to_stern": 12,
+      "to_port": 5,
+      "to_starboard": 6,
+      "epfd": 0,
+      "month": 11,
+      "day": 2,
+      "hour": 14,
+      "minute": 30,
+      "draught": 4.2,
+      "destination": "PORTO",
+      "dte": false
+    }
+  },
+  {
+    "channel": "B",
+    "index": 5,
+    "nmea": [
+      "!AIVDM,1,1,,B,H3rsj010u9@v1@E=@00000000000,0*07"
+    ],
+    "wire_hex": "603ebbc80040f4943e05054d4000000000000000007d37",
+    "payload_hex": "603ebbc80040f4943e05054d400000000000000000",
+    "expected": {
+      "msg_type": 24,
+      "repeat": 0,
+      "mmsi": 263123456,
+      "partno": 0,
+      "shipname": "PORTO TEST"
+    }
+  },
+  {
+    "channel": "B",
+    "index": 6,
+    "nmea": [
+      "!AIVDM,1,1,,B,H3rsj04T00000003DD5CD0102120,0*64"
+    ],
+    "wire_hex": "603ebbc801240000000000035141535000400810807a9b",
+    "payload_hex": "603ebbc80124000000000003514153500040081080",
+    "expected": {
+      "msg_type": 24,
+      "repeat": 0,
+      "mmsi": 263123456,
+      "partno": 1,
+      "ship_type": 36,
+      "vendorid": "",
+      "model": 0,
+      "serial": 0,
+      "callsign": "CTTEST",
+      "to_bow": 8,
+      "to_stern": 2,
+      "to_port": 1,
+      "to_starboard": 2
+    }
+  },
+  {
+    "channel": "B",
+    "index": 7,
+    "nmea": [
+      "!AIVDM,1,1,,B,C3rsj000Non:7P5pgE0nhdE0:h`:L8:90`:V`0000000BPP10Q00,0*5D"
+    ],
+    "wire_hex": "4c3ebbc800007b7d8a1e0178bd5036c2c5402b0a0a7082890282a6a000000000004a0801021000e6a6",
+    "payload_hex": "4c3ebbc800007b7d8a1e0178bd5036c2c5402b0a0a7082890282a6a000000000004a0801021000",
+    "expected": {
+      "msg_type": 19,
+      "repeat": 0,
+      "mmsi": 263123456,
+      "reserved_1": 0,
+      "speed": 12.3,
+      "accuracy": false,
+      "lon": -8.6,
+      "lat": 41.15,
+      "course": 87.6,
+      "heading": 88,
+      "second": 42,
+      "reserved_2": 0,
+      "shipname": "EXTENDED TEST",
+      "ship_type": 37,
+      "to_bow": 8,
+      "to_stern": 2,
+      "to_port": 1,
+      "to_starboard": 2,
+      "epfd": 0,
+      "raim": false,
+      "dte": false,
+      "assigned": false
+    }
+  },
+  {
+    "channel": "B",
+    "index": 8,
+    "nmea": [
+      "!AIVDM,1,1,,B,>3rsj01@E=@tpiT,2*01"
+    ],
+    "wire_hex": "383ebbc8005054d43ce3198ec6",
+    "payload_hex": "383ebbc8005054d43ce319",
+    "expected": {
+      "msg_type": 14,
+      "repeat": 0,
+      "mmsi": 263123456,
+      "text": "TESTONLY"
+    }
+  }
+]
