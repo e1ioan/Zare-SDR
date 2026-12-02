@@ -143,7 +143,7 @@ internal fun QuickHelpPanel(fullscreen: Boolean, onDismiss: () -> Unit) {
         )
         HelpLine(
             "Receive text",
-            "While receiving NFM, open Radio → ⋮ → Spectrogram → Detect spectrogram text. Enable Auto-save spectrogram WAV before the message arrives to keep it in Library.",
+            "While receiving NFM, open Radio → ⋮ → Decoders → Spectrogram → Detect spectrogram text. Enable Auto-save spectrogram WAV before the message arrives to keep it in Library.",
         )
         // component:foxhunt:begin
         HelpHeading("Fox hunt")

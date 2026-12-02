@@ -44,20 +44,29 @@ class RadioMenuOrderTest {
                     "Identify signal",
                     "Decoders",
                     FAVORITES_SCAN_PANEL,
-                    "Spectrogram",
                     "Fox hunt", // component:foxhunt:line
                     "RF gain / SQL",
                 )
             val tops = rows.map { ui.onNodeWithText(it).fetchSemanticsNode().boundsInRoot.top }
             assertTrue(tops.zipWithNext().all { (a, b) -> a < b })
+            val spectrogram = ui.onNodeWithText("Spectrogram")
+            spectrogram.assertDoesNotExist()
+            ui.onNodeWithText("Decoders").performClick()
             ui.onNodeWithText("Detect spectrogram text").assertDoesNotExist()
-            ui.onNodeWithText("Spectrogram").performClick()
+            spectrogram.performScrollTo().assertIsDisplayed()
+            val lastDecoder = ui.onNodeWithText(decoderLabel("BALLOON"))
+            assertTrue(
+                lastDecoder.fetchSemanticsNode().boundsInRoot.top <
+                    spectrogram.fetchSemanticsNode().boundsInRoot.top
+            )
+            spectrogram.performClick()
             ui.onNodeWithText("Detect spectrogram text").assertIsDisplayed().assertIsNotEnabled()
             ui.onNodeWithText("Auto-save spectrogram WAV").assertIsDisplayed().assertIsNotEnabled()
         } finally {
             activity.pause().stop().destroy()
         }
     }
+
     // component:foxhunt:begin
 
     @Test

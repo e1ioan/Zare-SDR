@@ -1,5 +1,24 @@
 # Zare SDR
 
+## A note from the developer
+
+A while back, I was looking for an Android SDR application to receive and decode SSTV images from satellites. I couldn't find what I was looking for in the apps available for such a cool little hobby.
+
+Anyway, I'm happy with how it turned out. I'd rate it as "useful and enjoyable" for myself. I can always have an SDR dongle in my car or backpack and catch a wave.
+
+Zare now supports RTL-SDR, SDRplay RSP1A and RSP1B, with built-in decoders for RDS, APRS/AX.25, AIS, ADS-B/Mode S, ACARS, RS41, ISM (OOK/FSK), DMR, M17, YSF (C4FM), D-STAR DV, SSTV, SSDV, Wenet, Horus Binary v1/v2 and Spectrogram Text.
+
+It also includes signal identification and analysis, satellite tracking, Doppler correction, antenna pointing, channel scanning, IQ recording and playback, and a smooth, intuitive interface.
+
+It's open source, free, and has no ads.
+
+- Google Play: https://play.google.com/store/apps/details?id=dev.carpathian.sdr
+- GitHub: https://github.com/e1ioan/Zare-SDR
+
+I hope you enjoy using it as much as I enjoyed building it.
+
+---
+
 **Zare** (ZAH-reh, Romanian for “horizon”) is a free, open-source Android SDR receiver. Connect a supported USB radio to listen, view the spectrum and waterfall, and decode signals. Local recordings can also be played without a receiver.
 
 ## Coming from Google Play? Get Zare Voice here
@@ -24,6 +43,26 @@ M17 voice is already included in the Google Play edition and does not require ei
 **[Download Zare Voice or Zare Full →](https://github.com/e1ioan/Zare-SDR/releases)**
 
 ---
+
+## Screenshots
+
+<p>
+  <img src="screenshots/01.png" alt="Zare screenshot 01" width="30%">
+  <img src="screenshots/02.png" alt="Zare screenshot 02" width="30%">
+  <img src="screenshots/03.png" alt="Zare screenshot 03" width="30%">
+</p>
+<p>
+  <img src="screenshots/04.png" alt="Zare screenshot 04" width="30%">
+  <img src="screenshots/05.png" alt="Zare screenshot 05" width="30%">
+  <img src="screenshots/06.png" alt="Zare screenshot 06" width="30%">
+</p>
+<p>
+  <img src="screenshots/07.png" alt="Zare screenshot 07" width="90%">
+</p>
+<p>
+  <img src="screenshots/08.png" alt="Zare screenshot 08" width="30%">
+  <img src="screenshots/09.png" alt="Zare screenshot 09" width="30%">
+</p>
 
 ## Features
 

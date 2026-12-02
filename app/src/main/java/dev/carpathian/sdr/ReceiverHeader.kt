@@ -170,10 +170,6 @@ internal fun ReceiverHeader(
                                 onPanel(FAVORITES_SCAN_PANEL)
                             },
                         )
-                        DropdownMenuItem(
-                            text = { Text("Spectrogram") }, trailingIcon = { Text("▸") },
-                            onClick = { mainMenu = false; spectrogramMenu = true },
-                        )
                         // component:foxhunt:begin
                         DropdownMenuItem(
                             text = { Text("Fox hunt") },
@@ -273,7 +269,37 @@ internal fun ReceiverHeader(
                             },
                         )
                     }
-                    DropdownMenu(expanded = spectrogramMenu, onDismissRequest = { spectrogramMenu = false }) {
+                    DropdownMenu(
+                        expanded = decoderMenu,
+                        onDismissRequest = { decoderMenu = false },
+                    ) {
+                        DecoderMenuItems(
+                            active = activeDecoder,
+                            flatGroups = true,
+                            enabled = !state.tuningLocked,
+                            onOff = {
+                                activeDecoder?.let { RadioService.selection.setEnabled(it, false) }
+                                decoderMenu = false
+                            },
+                            onSelect = { id ->
+                                decoderMenu = false
+                                onPanel(id)
+                            },
+                        )
+                        HorizontalDivider()
+                        DropdownMenuItem(
+                            text = { Text("Spectrogram") },
+                            trailingIcon = { Text("▸") },
+                            onClick = {
+                                decoderMenu = false
+                                spectrogramMenu = true
+                            },
+                        )
+                    }
+                    DropdownMenu(
+                        expanded = spectrogramMenu,
+                        onDismissRequest = { spectrogramMenu = false },
+                    ) {
                         val monitoring by RadioService.radio.textMonitor.ui.collectAsState()
                         val wavs = RadioService.radio.textMonitor.wavs
                         val autoSave by wavs.enabled.collectAsState()
@@ -308,24 +334,6 @@ internal fun ReceiverHeader(
                             onClick = {
                                 RadioService.radio.userCommands.run { wavs.setEnabled(!autoSave) }
                                 spectrogramMenu = false
-                            },
-                        )
-                    }
-                    DropdownMenu(
-                        expanded = decoderMenu,
-                        onDismissRequest = { decoderMenu = false },
-                    ) {
-                        DecoderMenuItems(
-                            active = activeDecoder,
-                            flatGroups = true,
-                            enabled = !state.tuningLocked,
-                            onOff = {
-                                activeDecoder?.let { RadioService.selection.setEnabled(it, false) }
-                                decoderMenu = false
-                            },
-                            onSelect = { id ->
-                                decoderMenu = false
-                                onPanel(id)
                             },
                         )
                     }

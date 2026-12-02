@@ -49,7 +49,7 @@ internal fun SpectrogramHelpMenu() {
             )
             Text("Read on the second phone", style = MaterialTheme.typography.titleSmall)
             Text(
-                "Connect an SDR and tune Zare to the same frequency. Select NFM, start reception and open Radio’s ⋮ → Spectrogram → Detect spectrogram text before the sender plays the WAV. Tap the alert to see the first letters. Use Later or drag the slider to read the rest as it arrives. To keep each message, enable Auto-save spectrogram WAV in the same Spectrogram submenu before it arrives. In Library, choose Play WAV to hear it or View spectrogram to read it."
+                "Connect an SDR and tune Zare to the same frequency. Select NFM, start reception and open Radio’s ⋮ → Decoders → Spectrogram → Detect spectrogram text before the sender plays the WAV. Tap the alert to see the first letters. Use Later or drag the slider to read the rest as it arrives. To keep each message, enable Auto-save spectrogram WAV in the same Spectrogram submenu before it arrives. In Library, choose Play WAV to hear it or View spectrogram to read it."
             )
             Text(
                 "To look live, long-press the signal on Radio’s spectrum and choose Spectrogram → FM audio. Use Capture again during the tones for another two-second snapshot."
