@@ -4,7 +4,7 @@
 
 A while back, I was looking for an Android SDR application to receive and decode SSTV images from satellites. I couldn't find what I was looking for in the apps available for such a cool little hobby.
 
-Anyway, I'm happy with how it turned out. I'd rate it as "useful and enjoyable" for myself. I can always have an SDR dongle in my car or backpack and catch a wave.
+Anyway, I'm happy with how it turned out. I'd rate it as "useful and enjoyable" for myself. I can always have an SDR dongle in my car or backpack and catch a signal.
 
 Zare now supports RTL-SDR, SDRplay RSP1A and RSP1B, with built-in decoders for RDS, APRS/AX.25, AIS, ADS-B/Mode S, ACARS, RS41, ISM (OOK/FSK), DMR, M17, YSF (C4FM), D-STAR DV, SSTV, SSDV, Wenet, Horus Binary v1/v2 and Spectrogram Text.
 
